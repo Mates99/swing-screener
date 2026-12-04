@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-04 03:35",
+ "generated_utc": "2026-12-04 11:32",
  "last_session": "2026-12-03",
  "universe_source": "nasdaq",
  "funnel": {
   "universe": 1890,
-  "evaluated_fresh": 1843,
-  "stale": 2,
+  "evaluated_fresh": 1844,
+  "stale": 1,
   "missing": 45,
   "sito": 422,
   "passed_T_and_V": 26,
