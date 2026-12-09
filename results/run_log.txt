@@ -1,4 +1,4 @@
-13:42:14 univerzum: 1868 titulov (nasdaq)
-13:45:57 Nasdaq kalendár výsledkov: 34/34 dní načítaných, 420 titulov
-13:46:48 {"universe": 1868, "evaluated_fresh": 1825, "stale": 0, "missing": 43, "sito": 417, "passed_T_and_V": 9, "finalists_checked": 9}
-13:46:48 {"nasdaq_earnings_coverage": 1.0, "finalists_earnings_unknown": 0, "finalists_revenue_unknown": 0}
+07:41:19 univerzum: 1868 titulov (nasdaq)
+07:44:34 Nasdaq kalendár výsledkov: 33/33 dní načítaných, 377 titulov
+07:45:44 {"universe": 1868, "evaluated_fresh": 1827, "stale": 0, "missing": 41, "sito": 427, "passed_T_and_V": 18, "finalists_checked": 18}
+07:45:44 {"nasdaq_earnings_coverage": 1.0, "finalists_earnings_unknown": 0, "finalists_revenue_unknown": 0}
