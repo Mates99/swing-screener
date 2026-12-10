@@ -8,6 +8,7 @@ import json
 import sys
 import time
 from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 import numpy as np
@@ -284,6 +285,13 @@ def main():
         log("Chýbajú SPY alebo QQQ, končím.")
         sys.exit(1)
     last_session = frames["SPY"].index[-1].strftime("%Y-%m-%d")
+    # Ochrana pred neúplnými dátami: GitHub spúšťa naplánované behy aj o mnoho hodín
+    # neskôr, niekedy až počas obchodovania. Ak posledná denná sviečka patrí dnešnej
+    # seanse, ktorá sa ešte neskončila, výsledok sa neukladá a ostáva posledný beh po závierke.
+    ny_now = datetime.now(ZoneInfo("America/New_York"))
+    if last_session == ny_now.strftime("%Y-%m-%d") and (ny_now.hour, ny_now.minute) < (16, 15):
+        log(f"Seansa {last_session} ešte beží (New York {ny_now:%H:%M}), výsledok neukladám.")
+        sys.exit(0)
     spy, qqq = regime(frames, "SPY"), regime(frames, "QQQ")
 
     meta = uni.assign(yf=[yf_symbol(s) for s in uni["symbol"].astype(str)]).set_index("yf")
