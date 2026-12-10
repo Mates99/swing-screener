@@ -2,8 +2,13 @@ name: Denny screening
 
 on:
   schedule:
-       - cron: "17 23 * * 1-5"  # hlavný beh večer po zatvorení trhu
-       - cron: "47 2 * * 2-6"   # záložný beh v noci   # 05:30 SELČ, po zatvorení amerického trhu (utorok až sobota)
+    # GitHub naplánované behy často odkladá o mnoho hodín, preto viac pokusov.
+    # Beh počas obchodovania výsledok neprepíše (ochrana v screen.py).
+    - cron: "37 21 * * 1-5"  # hneď po zatvorení trhu (22:37 SEČ)
+    - cron: "17 23 * * 1-5"  # hlavný beh večer
+    - cron: "17 1 * * 2-6"   # záloha v noci
+    - cron: "47 2 * * 2-6"   # záloha v noci
+    - cron: "17 4 * * 2-6"   # posledná záloha pred ranným reportom
   workflow_dispatch: {}       # tlačidlo "Run workflow" na ručné spustenie
 
 permissions:
