@@ -134,7 +134,7 @@ ARQT,Arcutis Biotherapeutics Inc. Common Stock,3730423474.0,Health Care,Biotechn
 ARW,Arrow Electronics Inc. Common Stock,8714345211.0,Technology,Electronic Components,United States
 ARWR,Arrowhead Pharmaceuticals Inc. Common Stock,6659846668.0,Health Care,Biotechnology: Pharmaceutical Preparations,United States
 ARX,Accelerant Holdings Class A Common Shares,4353875251.0,Finance,Specialty Insurers,Cayman Islands
-ARXS,Arxis Inc. Class A Common Stock,22470760636.0,Industrials,Military/Government/Technical,United States
+ARXS,Arxis Inc. Class A Common Stock,22270106834.0,Industrials,Military/Government/Technical,United States
 AS,Amer Sports Inc. Ordinary Shares,16467917938.0,Consumer Discretionary,Apparel,
 ASB,Associated Banc-Corp Common Stock,4935130652.0,Finance,Major Banks,United States
 ASH,Ashland Inc. Common Stock,3283081756.0,Consumer Discretionary,Specialty Chemicals,United States
@@ -143,7 +143,7 @@ ASND,Ascendis Pharma A/S Ordinary Share,17513310399.0,Health Care,Biotechnology:
 ASO,Academy Sports and Outdoors Inc. Common Stock,3606684548.0,Consumer Discretionary,Other Specialty Stores,United States
 ASR,Grupo Aeroportuario del Sureste S.A. de C.V. Common Stock,7593000000.0,Consumer Discretionary,Aerospace,Mexico
 ASTS,AST SpaceMobile Inc. Class A Common Stock,9960681413.0,Consumer Discretionary,Telecommunications Equipment,United States
-ATEN,A10 Networks Inc. Common Stock,2846738161.0,Telecommunications,Computer Communications Equipment,United States
+ATEN,A10 Networks Inc. Common Stock,2952607664.0,Telecommunications,Computer Communications Equipment,United States
 ATEX,Anterix Inc. Common Stock,2137531268.0,Telecommunications,Telecommunications Equipment,United States
 ATI,ATI Inc. Common Stock,27066747058.0,Industrials,Steel/Iron Ore,United States
 ATMU,Atmus Filtration Technologies Inc. Common Stock,4360683422.0,Consumer Discretionary,Auto Parts:O.E.M.,United States
@@ -157,7 +157,7 @@ AUGO,Aura Minerals Inc. Common Shares,5686196904.0,Basic Materials,Metal Mining,
 AUR,Aurora Innovation Inc. Class A Common Stock,6758398082.0,Technology,EDP Services,United States
 AVA,Avista Corporation Common Stock,3227137483.0,Utilities,Power Generation,United States
 AVAH,Aveanna Healthcare Holdings Inc. Common Stock,2696266500.0,Health Care,Medical/Nursing Services,United States
-AVAV,AeroVironment Inc. Common Stock,7099652069.0,Industrials,Aerospace,United States
+AVAV,AeroVironment Inc. Common Stock,7099231153.0,Industrials,Aerospace,United States
 AVEX,AEVEX Corp. Class A Common Stock,2213386269.0,Industrials,Aerospace,United States
 AVGO,Broadcom Inc. Common Stock,1538254487698.0,Technology,Semiconductors,United States
 AVNT,Avient Corporation Common Stock,3930391614.0,Industrials,Major Chemicals,United States
@@ -355,7 +355,7 @@ CHRD,Chord Energy Corporation Common Stock,6589397613.0,Energy,Oil & Gas Product
 CHRW,C.H. Robinson Worldwide Inc. Common Stock,16229246363.0,Industrials,Integrated Freight & Logistics,United States
 CHT,Chunghwa Telecom Co. Ltd.,39943092234.0,Telecommunications,Telecommunications Equipment,Taiwan
 CHTR,Charter Communications Inc. Class A Common Stock New,19988285330.0,Telecommunications,Cable & Other Pay Television Services,United States
-CHWY,Chewy Inc. Class A Common Stock,10363694115.0,Consumer Discretionary,Catalog/Specialty Distribution,United States
+CHWY,Chewy Inc. Class A Common Stock,10129092439.0,Consumer Discretionary,Catalog/Specialty Distribution,United States
 CHYM,Chime Financial Inc. Class A Common Stock,12829824270.0,Finance,Finance: Consumer Services,United States
 CI,The Cigna Group Common Stock,69912499485.0,Health Care,Medical Specialities,United States
 CIEN,Ciena Corporation Common Stock,33120090056.0,Utilities,Telecommunications Equipment,United States
@@ -410,15 +410,15 @@ COP,ConocoPhillips Common Stock,159851699706.0,Energy,Integrated oil Companies,U
 COR,Cencora Inc. Common Stock,68313023482.0,Health Care,Other Pharmaceuticals,United States
 CORT,Corcept Therapeutics Incorporated Common Stock,7555952245.0,Health Care,Biotechnology: Pharmaceutical Preparations,United States
 CORZ,Core Scientific Inc. Common Stock,3580044182.0,Finance,Finance: Consumer Services,United States
-COST,Costco Wholesale Corporation Common Stock,472907641253.0,Consumer Discretionary,Department/Specialty Retail Stores,United States
+COST,Costco Wholesale Corporation Common Stock,473636171736.0,Consumer Discretionary,Department/Specialty Retail Stores,United States
 COTY,Coty Inc. Class A Common Stock,3177241836.0,Consumer Discretionary,Package Goods/Cosmetics,United States
 CP,Canadian Pacific Kansas City Limited Common Shares,77903409157.0,Industrials,Railroads,Canada
 CPA,Copa Holdings S.A. Class A Common Stock,6062999941.0,Consumer Discretionary,Air Freight/Delivery Services,Panama
 CPAY,Corpay Inc. Common Stock,28627392583.0,Consumer Discretionary,Business Services,United States
-CPB,The Campbell's Company Common Stock,6561163246.0,Consumer Staples,Packaged Foods,United States
+CPB,The Campbell's Company Common Stock,6577375508.0,Consumer Staples,Packaged Foods,United States
 CPK,Chesapeake Utilities Corporation Common Stock,3326767810.0,Utilities,Oil & Gas Production,United States
 CPNG,Coupang Inc. Class A Common Stock,30746865980.0,Consumer Discretionary,Catalog/Specialty Distribution,United States
-CPRT,Copart Inc. (DE) Common Stock,29579250051.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,United States
+CPRT,Copart Inc. (DE) Common Stock,27851339709.0,Consumer Discretionary,Retail-Auto Dealers and Gas Stations,United States
 CPT,Camden Property Trust Common Stock,9673736062.0,Real Estate,Real Estate Investment Trusts,United States
 CR,Crane Company Common Stock,12455527238.0,Industrials,Metal Fabrications,United States
 CRBG,Corebridge Financial Inc. Common Stock,13614677037.0,Finance,Life Insurance,United States
@@ -437,7 +437,7 @@ CRSP,CRISPR Therapeutics AG Common Shares,4323326235.0,Health Care,Biotechnology
 CRUS,Cirrus Logic Inc. Common Stock,5138783079.0,Technology,Semiconductors,United States
 CRVL,CorVel Corp. Common Stock,4439979522.0,Finance,Specialty Insurers,United States
 CRWD,CrowdStrike Holdings Inc. Class A Common Stock,241901615409.0,Technology,Computer Software: Prepackaged Software,United States
-CRWV,CoreWeave Inc. Class A Common Stock,24430603055.0,Technology,Computer Software: Prepackaged Software,United States
+CRWV,CoreWeave Inc. Class A Common Stock,24738113055.0,Technology,Computer Software: Prepackaged Software,United States
 CSCO,Cisco Systems Inc. Common Stock (DE),457678809681.0,Telecommunications,Computer Communications Equipment,United States
 CSGP,CoStar Group Inc. Common Stock,12935145095.0,Finance,Real Estate,United States
 CSL,Carlisle Companies Incorporated Common Stock,15508145726.0,Industrials,Specialty Chemicals,United States
@@ -599,7 +599,7 @@ ERO,Ero Copper Corp. Common Shares,2217040911.0,Basic Materials,Metal Mining,Can
 EROK,EagleRock Land LLC Class A shares representing limited liability company interests,2893430540.0,Energy,Oil & Gas Production,
 ES,Eversource Energy (D/B/A) Common Stock,26538969596.0,Utilities,Electric Utilities: Central,United States
 ESAB,ESAB Corporation Common Stock,4639590059.0,Industrials,Industrial Machinery/Components,United States
-ESE,ESCO Technologies Inc. Common Stock,6804416422.0,Telecommunications,Telecommunications Equipment,United States
+ESE,ESCO Technologies Inc. Common Stock,6811024832.0,Telecommunications,Telecommunications Equipment,United States
 ESI,Element Solutions Inc. Common Stock,7192960548.0,Industrials,Major Chemicals,United States
 ESLT,Elbit Systems Ltd. Ordinary Shares,35497478023.0,Industrials,Military/Government/Technical,Israel
 ESNT,Essent Group Ltd. Common Shares,5522882097.0,Finance,Property-Casualty Insurers,Bermuda
@@ -839,7 +839,7 @@ HWKN,Hawkins Inc. Common Stock,3143967695.0,Consumer Discretionary,Specialty Che
 HWM,Howmet Aerospace Inc. Common Stock,88252792546.0,Industrials,Metal Fabrications,United States
 HXL,Hexcel Corporation Common Stock,5688242119.0,Industrials,Major Chemicals,United States
 HZN,Bright Horizon Energy Corporation Common Stock,10548318629.0,Utilities,Electric Utilities: Central,United States
-IAG,Iamgold Corporation Ordinary Shares,9982420500.0,Basic Materials,Precious Metals,Canada
+IAG,Iamgold Corporation Ordinary Shares,9920844132.0,Basic Materials,Precious Metals,Canada
 IBKR,Interactive Brokers Group Inc. Class A Common Stock,35038516777.0,Finance,Investment Bankers/Brokers/Service,United States
 IBM,International Business Machines Corporation Common Stock,263098004092.0,Technology,Computer Manufacturing,United States
 IBN,ICICI Bank Limited Common Stock,132569484234.0,Finance,Commercial Banks,India
@@ -928,7 +928,7 @@ KEP,Korea Electric Power Corporation Common Stock,12794344055.0,Utilities,Electr
 KEX,Kirby Corporation Common Stock,6634160000.0,Consumer Discretionary,Marine Transportation,United States
 KEY,KeyCorp Common Stock,19308590076.0,Finance,Major Banks,United States
 KEYS,Keysight Technologies Inc. Common Stock,49003247401.0,Industrials,Industrial Machinery/Components,United States
-KFY,Korn Ferry Common Stock,3660353314.0,Consumer Discretionary,Diversified Commercial Services,United States
+KFY,Korn Ferry Common Stock,3662786735.0,Consumer Discretionary,Diversified Commercial Services,United States
 KGC,Kinross Gold Corporation Common Stock,22356145000.0,Basic Materials,Precious Metals,Canada
 KGS,Kodiak Gas Services Inc. Common Stock,4490008368.0,Utilities,Natural Gas Distribution,United States
 KHC,The Kraft Heinz Company Common Stock,29601642795.0,Consumer Staples,Packaged Foods,United States
@@ -1021,7 +1021,7 @@ LRN,Stride Inc. Common Stock,3432868359.0,Real Estate,Other Consumer Services,Un
 LSCC,Lattice Semiconductor Corporation Common Stock,19457896786.0,Technology,Semiconductors,United States
 LSTR,Landstar System Inc. Common Stock,5087690767.0,Industrials,Trucking Freight/Courier Services,United States
 LTC,LTC Properties Inc. Common Stock,2417365600.0,Real Estate,Real Estate Investment Trusts,United States
-LTH,Life Time Group Holdings Inc. Common Stock,10129617895.0,Consumer Discretionary,Hotels/Resorts,United States
+LTH,Life Time Group Holdings Inc. Common Stock,10512967895.0,Consumer Discretionary,Hotels/Resorts,United States
 LULU,lululemon athletica inc. Common Stock,9678772052.0,Consumer Discretionary,Apparel,Canada
 LUMN,Lumen Technologies Inc. Common Stock,4428328298.0,Telecommunications,Telecommunications Equipment,United States
 LUNR,Intuitive Machines Inc. Class A Common Stock,2294100593.0,Industrials,Industrial Machinery/Components,United States
@@ -1133,7 +1133,7 @@ MTD,Mettler-Toledo International Inc. Common Stock,33115933093.0,Industrials,Bio
 MTDR,Matador Resources Company Common Stock,5837182500.0,Energy,Oil & Gas Production,United States
 MTG,MGIC Investment Corporation Common Stock,5170691631.0,Finance,Property-Casualty Insurers,United States
 MTH,Meritage Homes Corporation Common Stock,3948499460.0,Consumer Discretionary,Homebuilding,United States
-MTN,Vail Resorts Inc. Common Stock,4730789630.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,United States
+MTN,Vail Resorts Inc. Common Stock,4731011351.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,United States
 MTRN,Materion Corporation,3966627308.0,Industrials,Industrial Specialties,United States
 MTSI,MACOM Technology Solutions Holdings Inc. Common Stock,16687472974.0,Technology,Semiconductors,United States
 MTZ,MasTec Inc. Common Stock,13303439003.0,Industrials,Water Sewer Pipeline Comm & Power Line Construction,United States
@@ -1170,7 +1170,7 @@ NHI,National Health Investors Inc. Common Stock,3019800587.0,Real Estate,Real Es
 NI,NiSource Inc Common Stock,21047860011.0,Utilities,Power Generation,United States
 NIC,Nicolet Bankshares Inc. Common Stock,3157025892.0,Finance,Major Banks,United States
 NIQ,NIQ Global Intelligence plc Ordinary Shares,5035402348.0,Technology,Computer Software: Programming Data Processing,United States
-NJR,NewJersey Resources Corporation Common Stock,5572221096.0,Utilities,Oil/Gas Transmission,United States
+NJR,NewJersey Resources Corporation Common Stock,5572771644.0,Utilities,Oil/Gas Transmission,United States
 NKE,Nike Inc. Common Stock,50641604525.0,Consumer Discretionary,Shoe Manufacturing,United States
 NLY,Annaly Capital Management Inc. Common Stock,13826995159.0,Real Estate,Real Estate Investment Trusts,United States
 NMIH,NMI Holdings Inc. Common Stock,2742256187.0,Finance,Property-Casualty Insurers,United States
@@ -1197,7 +1197,7 @@ NTSK,Netskope Inc. Class A Common Stock,14346969877.0,Technology,Computer Softwa
 NTST,NetSTREIT Corp. Common Stock,2333004216.0,Real Estate,Real Estate Investment Trusts,United States
 NU,Nu Holdings Ltd. Class A Ordinary Shares,59409166888.0,Finance,Finance: Consumer Services,Cayman Islands
 NUE,Nucor Corporation Common Stock,56881634038.0,Industrials,Steel/Iron Ore,United States
-NVDA,NVIDIA Corporation Common Stock,3024791000000.0,Technology,Semiconductors,United States
+NVDA,NVIDIA Corporation Common Stock,3012240000000.0,Technology,Semiconductors,United States
 NVMI,Nova Ltd. Ordinary Shares,9283806121.0,Technology,Electronic Components,Israel
 NVO,Novo Nordisk A/S Common Stock,179619001544.0,Health Care,Biotechnology: Pharmaceutical Preparations,Denmark
 NVR,NVR Inc. Common Stock,14180973896.0,Consumer Discretionary,Homebuilding,United States
@@ -1234,7 +1234,7 @@ OMC,Omnicom Group Inc. Common Stock,25052854512.0,Consumer Discretionary,Adverti
 OMF,OneMain Holdings Inc. Common Stock,6046435499.0,Finance,Finance: Consumer Services,United States
 ON,ON Semiconductor Corporation Common Stock,23995495902.0,Technology,Semiconductors,United States
 ONB,Old National Bancorp Common Stock,8208198600.0,Finance,Major Banks,United States
-ONDS,Ondas Inc. Common Stock,2428199440.0,Technology,Radio And Television Broadcasting And Communications Equipment,United States
+ONDS,Ondas Inc. Common Stock,2435256887.0,Technology,Radio And Television Broadcasting And Communications Equipment,United States
 ONON,On Holding AG Class A Ordinary Shares,17837422429.0,Consumer Discretionary,Shoe Manufacturing,
 ONTO,Onto Innovation Inc. Common Stock,8243958141.0,Industrials,Industrial Machinery/Components,United States
 OPCH,Option Care Health Inc. Common Stock,4724682664.0,Health Care,Medical/Nursing Services,United States
@@ -1259,7 +1259,7 @@ OVV,Ovintiv Inc. (DE),16141293344.0,Energy,Oil & Gas Production,Canada
 OWL,Blue Owl Capital Inc. Class A Common Stock,13638168740.0,Finance,Investment Managers,United States
 OXY,Occidental Petroleum Corporation Common Stock,52579465166.0,Energy,Oil & Gas Production,United States
 OZK,Bank OZK Common Stock,5011930648.0,Finance,Major Banks,United States
-P,Everpure Inc. Class A common stock,36361757629.0,Technology,Electronic Components,United States
+P,Everpure Inc. Class A common stock,36513207787.0,Technology,Electronic Components,United States
 PAAS,Pan American Silver Corp. Common Stock,14270464420.0,Basic Materials,Precious Metals,Canada
 PAC,Grupo Aeroportuario Del Pacifico S.A. B. de C.V. Grupo Aeroportuario Del Pacifico S.A. de C.V. (each representing 10 Series B shares),13030898580.0,Consumer Discretionary,Aerospace,Mexico
 PACS,PACS Group Inc. Common Stock,7558414641.0,Health Care,Hospital/Nursing Management,United States
@@ -1412,7 +1412,7 @@ RIG,Transocean Ltd (Switzerland) Common Stock,10417876299.0,Energy,Oil & Gas Pro
 RIO,Rio Tinto Plc Common Stock,98341540934.0,Basic Materials,Metal Mining,Australia
 RIOT,Riot Platforms Inc. Common Stock ,6678274577.0,Finance,Finance: Consumer Services,United States
 RITM,Rithm Capital Corp. Common Stock,4584521725.0,Real Estate,Real Estate Investment Trusts,United States
-RIVN,Rivian Automotive Inc. Class A Common Stock,16077589148.0,Industrials,Auto Manufacturing,United States
+RIVN,Rivian Automotive Inc. Class A Common Stock,16297947329.0,Industrials,Auto Manufacturing,United States
 RJF,Raymond James Financial Inc. Common Stock,29429917464.0,Finance,Investment Bankers/Brokers/Service,United States
 RKLB,Rocket Lab Corporation Common Stock,35772383789.0,Industrials,Military/Government/Technical,United States
 RKT,Rocket Companies Inc. Class A Common Stock,42156953473.0,Finance,Finance: Consumer Services,United States
@@ -1454,7 +1454,7 @@ S,SentinelOne Inc. Class A Common Stock,11071843034.0,Technology,Computer Softwa
 SA,Seabridge Gold Inc. Common Shares New,2310747257.0,Basic Materials,Precious Metals,Canada
 SAIA,Saia Inc. Common Stock,8408317660.0,Industrials,Trucking Freight/Courier Services,United States
 SAIC,Science Applications International Corporation Common Stock,6910035316.0,Technology,EDP Services,United States
-SAIL,SailPoint Inc. Common Stock,13350768538.0,Technology,Computer Software: Prepackaged Software,United States
+SAIL,SailPoint Inc. Common Stock,13453897042.0,Technology,Computer Software: Prepackaged Software,United States
 SAM,Boston Beer Company Inc. (The) Common Stock,2182363971.0,Consumer Staples,Beverages (Production/Distribution),United States
 SAN,Banco Santander S.A. Sponsored ADR (Spain),161465372592.0,Finance,Commercial Banks,Spain
 SANM,Sanmina Corporation Common Stock,8266826787.0,Technology,Electrical Products,United States
@@ -1702,7 +1702,7 @@ UHS,Universal Health Services Inc. Common Stock,10283408109.0,Health Care,Hospit
 UI,Ubiquiti Inc. Common Stock,43821191042.0,Technology,Radio And Television Broadcasting And Communications Equipment,United States
 ULS,UL Solutions Inc. Class A Common Stock,15990713402.0,Health Care,Precision Instruments,United States
 ULTA,Ulta Beauty Inc. Common Stock,26725451698.0,Consumer Discretionary,Other Specialty Stores,United States
-UMBF,UMB Financial Corporation Common Stock,8990515181.0,Finance,Major Banks,United States
+UMBF,UMB Financial Corporation Common Stock,8990857980.0,Finance,Major Banks,United States
 UMC,United Microelectronics Corporation (NEW) Common Stock,32829911748.0,Technology,Semiconductors,Taiwan
 UNF,Unifirst Corporation Common Stock,3444966582.0,Consumer Discretionary,Other Consumer Services,United States
 UNFI,United Natural Foods Inc. Common Stock,3384939370.0,Consumer Discretionary,Food Distributors,United States
@@ -1793,8 +1793,8 @@ WIT,Wipro Limited Common Stock,21540220808.0,Technology,EDP Services,India
 WIX,Wix.com Ltd. Ordinary Shares,2590275483.0,Technology,Computer Software: Programming Data Processing,Israel
 WK,Workiva Inc. Class A Common Stock,3598260794.0,Technology,Computer Software: Prepackaged Software,United States
 WLK,Westlake Corporation Common Stock,7216660306.0,Industrials,Major Chemicals,United States
-WLY,John Wiley & Sons Inc. Common Stock,2425991966.0,Consumer Discretionary,Books,United States
-WLYB,John Wiley & Sons Inc. Common Stock,2434621776.0,Consumer Discretionary,Books,United States
+WLY,John Wiley & Sons Inc. Common Stock,2406855703.0,Consumer Discretionary,Books,United States
+WLYB,John Wiley & Sons Inc. Common Stock,2415417441.0,Consumer Discretionary,Books,United States
 WM,Waste Management Inc. Common Stock,96386703638.0,Utilities,Environmental Services,United States
 WMB,Williams Companies Inc. (The) Common Stock,180766921697.0,Utilities,Natural Gas Distribution,United States
 WMG,Warner Music Group Corp. Class A Common Stock,17582102214.0,Consumer Discretionary,Services-Misc. Amusement & Recreation,United States
