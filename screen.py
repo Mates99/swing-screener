@@ -28,6 +28,27 @@ BAD_NAME_WORDS = (" ETF", " Fund", " Notes", " Preferred", " Warrant", " Unit", 
 
 LOG_LINES = []
 
+# N1 podľa sektora (od 14.12.2026): technológie sa riadia QQQ, ostatné sektory
+# svojím sektorovým ETF, neznámy sektor SPY.
+SECTOR_ETF = {
+    "Technology": "QQQ",
+    "Consumer Discretionary": "XLY",
+    "Finance": "XLF",
+    "Industrials": "XLI",
+    "Health Care": "XLV",
+    "Utilities": "XLU",
+    "Real Estate": "XLRE",
+    "Energy": "XLE",
+    "Consumer Staples": "XLP",
+    "Basic Materials": "XLB",
+    "Telecommunications": "XLC",
+}
+SEMAPHORE_ETFS = sorted(set(SECTOR_ETF.values()) - {"QQQ"})
+
+
+def semaphore_etf(sector):
+    return SECTOR_ETF.get(sector or "", "SPY")
+
 
 def log(msg):
     print(msg, flush=True)
@@ -280,7 +301,7 @@ def main():
     tickers = [yf_symbol(s) for s in uni["symbol"].astype(str)]
     log(f"univerzum: {len(tickers)} titulov ({uni_source})")
 
-    frames = download(["SPY", "QQQ"] + tickers)
+    frames = download(["SPY", "QQQ"] + SEMAPHORE_ETFS + tickers)
     if "SPY" not in frames or "QQQ" not in frames:
         log("Chýbajú SPY alebo QQQ, končím.")
         sys.exit(1)
@@ -293,6 +314,12 @@ def main():
         log(f"Seansa {last_session} ešte beží (New York {ny_now:%H:%M}), výsledok neukladám.")
         sys.exit(0)
     spy, qqq = regime(frames, "SPY"), regime(frames, "QQQ")
+    sem = {"SPY": spy, "QQQ": qqq}
+    for etf in SEMAPHORE_ETFS:
+        if etf in frames:
+            sem[etf] = regime(frames, etf)
+        else:
+            log(f"Chýba sektorové ETF {etf}, jeho sektor sa riadi SPY.")
 
     meta = uni.assign(yf=[yf_symbol(s) for s in uni["symbol"].astype(str)]).set_index("yf")
     rows, stale = [], 0
@@ -310,6 +337,10 @@ def main():
                      **m, "rs63_pct": round(m["ret63_pct"] - spy["ret63_pct"], 2),
                      "rs20_pct": round(m["ret20_pct"] - spy["ret20_pct"], 2),
                      "sito": sito, "passed": not fails, "fails": ",".join(fails)})
+        sector = rows[-1]["sector"]
+        etf = semaphore_etf(sector) if semaphore_etf(sector) in sem else "SPY"
+        rows[-1]["n1_etf"] = etf
+        rows[-1]["n1_veto"] = sem[etf]["veto"]
 
     allm = pd.DataFrame(rows).sort_values("rs20_pct", ascending=False)
     allm.to_csv(OUT / "all.csv", index=False)
@@ -330,6 +361,7 @@ def main():
         f2 = None if extra["revenue_growth_pct"] is None else extra["revenue_growth_pct"] > 0
         finalists.append({
             "ticker": r["ticker"], "name": r["name"], "sector": r["sector"],
+            "n1_etf": r["n1_etf"], "n1_veto": bool(r["n1_veto"]),
             "market_cap_bn": r["market_cap_bn"], "band": "2-5 mld." if (r["market_cap_bn"] or 0) < 5 else "nad 5 mld.",
             "close": r["close"], "entry_cap": round(r["close"] * 1.02, 2),
             "sl_hint": round(r["close"] * 1.02 * 0.93, 2), "tp_hint": round(r["close"] * 1.02 * 1.12, 2),
@@ -360,7 +392,8 @@ def main():
             "finalists_checked": len(finalists),
         },
         "first_fail_after_sito": dict(sorted(fail_counts.items(), key=lambda x: -x[1])),
-        "N1": {"SPY": spy, "QQQ": qqq, "veto": spy["veto"] or qqq["veto"]},
+        "N1": {"SPY": spy, "QQQ": qqq, "veto": spy["veto"] or qqq["veto"],
+               "sectors": {k: v for k, v in sem.items()}, "sector_etf": SECTOR_ETF},
         "data_quality": {
             "nasdaq_earnings_coverage": round(nasdaq_cov, 2),
             "finalists_earnings_unknown": sum(1 for f in finalists if f["F1_earnings_ok"] is None),
