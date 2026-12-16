@@ -1,5 +1,4 @@
-09:36:59 univerzum: 1840 titulov (nasdaq)
-09:38:37 Chýba sektorové ETF XLRE, jeho sektor sa riadi SPY.
-09:40:05 Nasdaq kalendár výsledkov: 33/33 dní načítaných, 650 titulov
-09:40:48 {"universe": 1840, "evaluated_fresh": 1796, "stale": 5, "missing": 39, "sito": 315, "passed_T_and_V": 6, "finalists_checked": 6}
-09:40:48 {"nasdaq_earnings_coverage": 1.0, "finalists_earnings_unknown": 0, "finalists_revenue_unknown": 0}
+10:12:31 univerzum: 1840 titulov (nasdaq)
+10:15:38 Nasdaq kalendár výsledkov: 33/33 dní načítaných, 650 titulov
+10:16:21 {"universe": 1840, "evaluated_fresh": 1795, "stale": 5, "missing": 40, "sito": 315, "passed_T_and_V": 6, "finalists_checked": 6}
+10:16:21 {"nasdaq_earnings_coverage": 1.0, "finalists_earnings_unknown": 0, "finalists_revenue_unknown": 0}

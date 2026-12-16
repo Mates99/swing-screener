@@ -1,12 +1,12 @@
 {
- "generated_utc": "2026-12-16 09:36",
+ "generated_utc": "2026-12-16 10:12",
  "last_session": "2026-12-14",
  "universe_source": "nasdaq",
  "funnel": {
   "universe": 1840,
-  "evaluated_fresh": 1796,
+  "evaluated_fresh": 1795,
   "stale": 5,
-  "missing": 39,
+  "missing": 40,
   "sito": 315,
   "passed_T_and_V": 6,
   "finalists_checked": 6
@@ -143,6 +143,18 @@
     "veto": false,
     "ret63_pct": 6.35,
     "ret20_pct": -3.57
+   },
+   "XLRE": {
+    "close": 43.54,
+    "ma50": 43.11,
+    "vs_ma50_pct": 0.99,
+    "below_last2": [
+     false,
+     false
+    ],
+    "veto": false,
+    "ret63_pct": 1.09,
+    "ret20_pct": -1.87
    },
    "XLU": {
     "close": 42.15,
