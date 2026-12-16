@@ -475,7 +475,7 @@ D,Dominion Energy Inc. Common Stock,55263136681.0,Utilities,Electric Utilities: 
 DAC,Danaos Corporation Common Stock,2529372851.0,Consumer Discretionary,Marine Transportation,Greece
 DAL,Delta Air Lines Inc. Common Stock,52876417981.0,Consumer Discretionary,Air Freight/Delivery Services,United States
 DAR,Darling Ingredients Inc. Common Stock,7176592211.0,Consumer Staples,Packaged Foods,United States
-DASH,DoorDash Inc. Class A Common Stock,73143749052.0,Consumer Discretionary,Business Services,United States
+DASH,DoorDash Inc. Class A Common Stock,73148114092.0,Consumer Discretionary,Business Services,United States
 DAVE,Dave Inc. Class A Common Stock,2843003057.0,Finance,Finance: Consumer Services,United States
 DB,Deutsche Bank AG Common Stock,57311280000.0,Finance,Major Banks,Germany
 DBX,Dropbox Inc. Class A Common Stock,8072642656.0,Technology,Computer Software: Prepackaged Software,United States
@@ -489,7 +489,7 @@ DELL,Dell Technologies Inc. Class C Common Stock ,185999640942.0,Technology,Comp
 DEO,Diageo plc Common Stock,61083572776.0,Consumer Staples,Beverages (Production/Distribution),United Kingdom
 DFTX,Definium Therapeutics Inc. Common Shares,4525911851.0,Health Care, Medicinal Chemicals and Botanical Products ,United States
 DG,Dollar General Corporation Common Stock,29965127111.0,Consumer Discretionary,Department/Specialty Retail Stores,United States
-DGII,Digi International Inc. Common Stock,2314183264.0,Telecommunications,Computer Communications Equipment,United States
+DGII,Digi International Inc. Common Stock,2327093479.0,Telecommunications,Computer Communications Equipment,United States
 DGX,Quest Diagnostics Incorporated Common Stock,28913012384.0,Health Care,Medical Specialities,United States
 DHI,D.R. Horton Inc. Common Stock,35952749267.0,Consumer Discretionary,Homebuilding,United States
 DHR,Danaher Corporation Common Stock,156106452540.0,Industrials,Industrial Machinery/Components,United States
@@ -588,7 +588,7 @@ EQH,Equitable Holdings Inc. Common Stock,12435163105.0,Finance,Specialty Insurer
 EQIX,Equinix Inc. Common Stock REIT,100985902257.0,Real Estate,Real Estate Investment Trusts,United States
 EQNR,Equinor ASA,89209670350.0,Energy,Integrated oil Companies,Norway
 EQPT,EquipmentShare.com Inc Class A Common Stock,3971034803.0,Consumer Discretionary,Diversified Commercial Services,United States
-EQT,EQT Corporation Common Stock,29012962620.0,Energy,Oil & Gas Production,United States
+EQT,EQT Corporation Common Stock,29012982471.0,Energy,Oil & Gas Production,United States
 EQX,Equinox Gold Corp. Common Shares,11017371553.0,Basic Materials,Precious Metals,Canada
 ERAS,Erasca Inc. Common Stock,6471636311.0,Health Care,Biotechnology: Pharmaceutical Preparations,United States
 ERIE,Erie Indemnity Company Class A Common Stock,11641209552.0,Finance,Specialty Insurers,United States
@@ -810,7 +810,7 @@ HON,Honeywell International Inc. Common Stock,68952485206.0,Industrials,Aerospac
 HONA,Honeywell Aerospace Inc. Common Stock ,51720573725.0,Industrials,Aerospace,United States
 HOOD,Robinhood Markets Inc. Class A Common Stock,57568407339.0,Finance,Investment Bankers/Brokers/Service,United States
 HP,Helmerich & Payne Inc. Common Stock,3098485906.0,Energy,Oil & Gas Production,United States
-HPE,Hewlett Packard Enterprise Company Common Stock,56616372824.0,Technology,Retail: Computer Software & Peripheral Equipment,United States
+HPE,Hewlett Packard Enterprise Company Common Stock,56024052269.0,Technology,Retail: Computer Software & Peripheral Equipment,United States
 HPQ,HP Inc. Common Stock,24227001878.0,Technology,Computer Manufacturing,United States
 HQY,HealthEquity Inc. Common Stock,7861000841.0,Consumer Discretionary,Business Services,United States
 HR,Healthcare Realty Trust Incorporated Common Stock,6934989995.0,Real Estate,Real Estate Investment Trusts,United States
@@ -1323,7 +1323,7 @@ PNW,Pinnacle West Capital Corporation Common Stock,11895898467.0,Utilities,Elect
 PODD,Insulet Corporation Common Stock,9787560457.0,Health Care,Medical/Dental Instruments,United States
 POOL,Pool Corporation Common Stock,7228724156.0,Consumer Discretionary,Industrial Specialties,United States
 POR,Portland General Electric Co Common Stock,5250020392.0,Utilities,Electric Utilities: Central,United States
-POST,Post Holdings Inc. Common Stock,3208459497.0,Consumer Staples,Packaged Foods,United States
+POST,Post Holdings Inc. Common Stock,3203824586.0,Consumer Staples,Packaged Foods,United States
 POWI,Power Integrations Inc. Common Stock,2241428584.0,Technology,Semiconductors,United States
 POWL,Powell Industries Inc. Common Stock,5330593484.0,Energy,Electrical Products,United States
 PPC,Pilgrim's Pride Corporation Common Stock,7083832298.0,Consumer Staples,Meat/Poultry/Fish,United States
@@ -1504,7 +1504,7 @@ SLM,SLM Corporation Common Stock,2632624891.0,Finance,Finance: Consumer Services
 SLS,SELLAS Life Sciences Group Inc. Common Stock,2318897843.0,Health Care,Biotechnology: Pharmaceutical Preparations,United States
 SM,SM Energy Company Common Stock,6171606923.0,Energy,Oil & Gas Production,United States
 SMA,SmartStop Self Storage REIT Inc. Common Stock,2121694862.0,Real Estate,Real Estate Investment Trusts,United States
-SMCI,Super Micro Computer Inc. Common Stock,13896512896.0,Technology,Computer Manufacturing,United States
+SMCI,Super Micro Computer Inc. Common Stock,13943748623.0,Technology,Computer Manufacturing,United States
 SMG,Scotts Miracle-Gro Company (The) Common Stock,3048321447.0,Industrials,Agricultural Chemicals,United States
 SMMT,Summit Therapeutics Inc. Common Stock ,18058669268.0,Health Care,Biotechnology: Pharmaceutical Preparations,United States
 SMTC,Semtech Corporation Common Stock,10051287336.0,Technology,Semiconductors,United States
@@ -1637,6 +1637,7 @@ TR,Tootsie Roll Industries Inc. Common Stock,2566912914.0,Consumer Staples,Speci
 TREX,Trex Company Inc. Common Stock,4929886932.0,Basic Materials,Forest Products,United States
 TRGP,Targa Resources Inc. Common Stock,62368705458.0,Utilities,Natural Gas Distribution,United States
 TRI,Thomson Reuters Corporation Common Shares,43233187195.0,Consumer Discretionary,Publishing,United States
+TRLN,Treeline Biosciences Inc. Common Stock,2034964000.0,Industrials,Biotechnology: Laboratory Analytical Instruments,United States
 TRLV,Trulieve Cannabis Corp. Subordinate Voting Shares,2066965598.0,Health Care, Medicinal Chemicals and Botanical Products ,United States
 TRMB,Trimble Inc. Common Stock,11828938852.0,Industrials,Industrial Machinery/Components,United States
 TRMD,TORM plc Class A Common Stock,3441880553.0,Consumer Discretionary,Marine Transportation,United Kingdom
