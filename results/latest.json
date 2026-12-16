@@ -1,196 +1,195 @@
 {
- "generated_utc": "2026-12-16 12:24",
- "last_session": "2026-12-14",
+ "generated_utc": "2026-12-16 13:45",
+ "last_session": "2026-12-15",
  "universe_source": "nasdaq",
  "funnel": {
   "universe": 1841,
-  "evaluated_fresh": 1797,
-  "stale": 5,
+  "evaluated_fresh": 1802,
+  "stale": 0,
   "missing": 39,
-  "sito": 315,
-  "passed_T_and_V": 6,
-  "finalists_checked": 6
+  "sito": 288,
+  "passed_T_and_V": 5,
+  "finalists_checked": 5
  },
  "first_fail_after_sito": {
-  "T1": 94,
-  "T2": 64,
-  "T6": 50,
-  "V1": 42,
-  "T7": 33,
-  "T3": 13,
-  "T4": 12,
-  "T5": 1
+  "T1": 111,
+  "T6": 43,
+  "T2": 42,
+  "V1": 38,
+  "T7": 31,
+  "T3": 11,
+  "T4": 7
  },
  "N1": {
   "SPY": {
-   "close": 697.43,
-   "ma50": 747.47,
-   "vs_ma50_pct": -6.7,
+   "close": 688.57,
+   "ma50": 745.75,
+   "vs_ma50_pct": -7.67,
    "below_last2": [
     true,
     true
    ],
    "veto": true,
-   "ret63_pct": -7.92,
-   "ret20_pct": -7.55
+   "ret63_pct": -8.68,
+   "ret20_pct": -6.94
   },
   "QQQ": {
-   "close": 631.8,
-   "ma50": 686.34,
-   "vs_ma50_pct": -7.95,
+   "close": 626.53,
+   "ma50": 683.75,
+   "vs_ma50_pct": -8.37,
    "below_last2": [
     true,
     true
    ],
    "veto": true,
-   "ret63_pct": -10.32,
-   "ret20_pct": -7.07
+   "ret63_pct": -11.1,
+   "ret20_pct": -5.32
   },
   "veto": true,
   "sectors": {
    "SPY": {
-    "close": 697.43,
-    "ma50": 747.47,
-    "vs_ma50_pct": -6.7,
+    "close": 688.57,
+    "ma50": 745.75,
+    "vs_ma50_pct": -7.67,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": -7.92,
-    "ret20_pct": -7.55
+    "ret63_pct": -8.68,
+    "ret20_pct": -6.94
    },
    "QQQ": {
-    "close": 631.8,
-    "ma50": 686.34,
-    "vs_ma50_pct": -7.95,
+    "close": 626.53,
+    "ma50": 683.75,
+    "vs_ma50_pct": -8.37,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": -10.32,
-    "ret20_pct": -7.07
+    "ret63_pct": -11.1,
+    "ret20_pct": -5.32
    },
    "XLB": {
-    "close": 49.1,
-    "ma50": 51.18,
-    "vs_ma50_pct": -4.06,
+    "close": 48.0,
+    "ma50": 51.15,
+    "vs_ma50_pct": -6.16,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": -3.21,
-    "ret20_pct": -5.99
+    "ret63_pct": -4.69,
+    "ret20_pct": -6.74
    },
    "XLC": {
-    "close": 108.85,
-    "ma50": 107.5,
-    "vs_ma50_pct": 1.26,
+    "close": 108.01,
+    "ma50": 107.43,
+    "vs_ma50_pct": 0.54,
     "below_last2": [
      false,
      false
     ],
     "veto": false,
-    "ret63_pct": -4.54,
-    "ret20_pct": 0.15
+    "ret63_pct": -4.42,
+    "ret20_pct": 1.11
    },
    "XLE": {
-    "close": 58.28,
-    "ma50": 64.28,
-    "vs_ma50_pct": -9.34,
+    "close": 56.96,
+    "ma50": 64.15,
+    "vs_ma50_pct": -11.21,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": -11.6,
-    "ret20_pct": -10.28
+    "ret63_pct": -11.04,
+    "ret20_pct": -10.57
    },
    "XLF": {
-    "close": 53.66,
-    "ma50": 56.19,
-    "vs_ma50_pct": -4.51,
+    "close": 52.81,
+    "ma50": 56.17,
+    "vs_ma50_pct": -5.99,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": -5.61,
-    "ret20_pct": -8.55
+    "ret63_pct": -5.58,
+    "ret20_pct": -9.23
    },
    "XLI": {
-    "close": 162.15,
-    "ma50": 167.01,
-    "vs_ma50_pct": -2.91,
+    "close": 159.19,
+    "ma50": 166.8,
+    "vs_ma50_pct": -4.56,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": -3.97,
-    "ret20_pct": -3.93
+    "ret63_pct": -5.64,
+    "ret20_pct": -3.91
    },
    "XLP": {
-    "close": 89.05,
-    "ma50": 89.09,
-    "vs_ma50_pct": -0.05,
+    "close": 87.9,
+    "ma50": 89.23,
+    "vs_ma50_pct": -1.49,
     "below_last2": [
      true,
-     false
+     true
     ],
-    "veto": false,
-    "ret63_pct": 6.35,
-    "ret20_pct": -3.57
+    "veto": true,
+    "ret63_pct": 5.48,
+    "ret20_pct": -5.08
    },
    "XLRE": {
-    "close": 43.54,
-    "ma50": 43.11,
-    "vs_ma50_pct": 0.99,
+    "close": 43.51,
+    "ma50": 43.17,
+    "vs_ma50_pct": 0.79,
     "below_last2": [
      false,
      false
     ],
     "veto": false,
-    "ret63_pct": 1.09,
-    "ret20_pct": -1.87
+    "ret63_pct": 1.64,
+    "ret20_pct": -1.67
    },
    "XLU": {
-    "close": 42.15,
-    "ma50": 42.91,
-    "vs_ma50_pct": -1.78,
+    "close": 41.89,
+    "ma50": 42.95,
+    "vs_ma50_pct": -2.47,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 2.01,
-    "ret20_pct": -4.29
+    "ret63_pct": 1.38,
+    "ret20_pct": -5.05
    },
    "XLV": {
-    "close": 178.4,
-    "ma50": 180.67,
-    "vs_ma50_pct": -1.25,
+    "close": 175.89,
+    "ma50": 180.84,
+    "vs_ma50_pct": -2.73,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 6.41,
-    "ret20_pct": -5.53
+    "ret63_pct": 4.84,
+    "ret20_pct": -6.38
    },
    "XLY": {
-    "close": 115.43,
-    "ma50": 116.44,
-    "vs_ma50_pct": -0.86,
+    "close": 113.66,
+    "ma50": 116.5,
+    "vs_ma50_pct": -2.44,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 4.1,
-    "ret20_pct": -3.79
+    "ret63_pct": 3.16,
+    "ret20_pct": -3.8
    }
   },
   "sector_etf": {
@@ -214,113 +213,29 @@
  },
  "finalists": [
   {
-   "ticker": "VSTS",
-   "name": "Vestis Corporation Common Stock",
-   "sector": "Consumer Discretionary",
-   "n1_etf": "XLY",
-   "n1_veto": true,
-   "market_cap_bn": 2.18,
-   "band": "2-5 mld.",
-   "close": 16.72,
-   "entry_cap": 17.05,
-   "sl_hint": 15.86,
-   "tp_hint": 19.1,
-   "rs63_pct": 33.92,
-   "ret63_pct": 26.0,
-   "atr_pct": 4.37,
-   "vs_ma20_pct": 9.78,
-   "vs_ma50_pct": 13.36,
-   "ret20_pct": 18.67,
-   "rs20_pct": 26.22,
-   "trend_age": 15,
-   "earnings_date": "2027-01-28",
-   "bdays_to_earnings": 31,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": -1.8,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": false
-  },
-  {
-   "ticker": "AXGN",
-   "name": "Axogen Inc. Common Stock",
+   "ticker": "TVTX",
+   "name": "Travere Therapeutics Inc. Common Stock",
    "sector": "Health Care",
    "n1_etf": "XLV",
    "n1_veto": true,
-   "market_cap_bn": 3.82,
-   "band": "2-5 mld.",
-   "close": 62.82,
-   "entry_cap": 64.08,
-   "sl_hint": 59.59,
-   "tp_hint": 71.77,
-   "rs63_pct": 47.61,
-   "ret63_pct": 39.69,
-   "atr_pct": 3.5,
-   "vs_ma20_pct": 4.21,
-   "vs_ma50_pct": 25.97,
-   "ret20_pct": 12.32,
-   "rs20_pct": 19.87,
-   "trend_age": 33,
-   "earnings_date": "2027-02-23",
-   "bdays_to_earnings": 49,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 26.2,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "TAC",
-   "name": "TransAlta Corporation Ordinary Shares",
-   "sector": "Utilities",
-   "n1_etf": "XLU",
-   "n1_veto": true,
-   "market_cap_bn": 4.74,
-   "band": "2-5 mld.",
-   "close": 14.79,
-   "entry_cap": 15.09,
-   "sl_hint": 14.03,
-   "tp_hint": 16.9,
-   "rs63_pct": 36.53,
-   "ret63_pct": 28.61,
-   "atr_pct": 3.58,
-   "vs_ma20_pct": 8.99,
-   "vs_ma50_pct": 11.88,
-   "ret20_pct": 11.96,
-   "rs20_pct": 19.51,
-   "trend_age": 14,
-   "earnings_date": "2027-02-25",
-   "bdays_to_earnings": 51,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": -11.6,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": false
-  },
-  {
-   "ticker": "RYTM",
-   "name": "Rhythm Pharmaceuticals Inc. Common Stock",
-   "sector": "Health Care",
-   "n1_etf": "XLV",
-   "n1_veto": true,
-   "market_cap_bn": 8.85,
+   "market_cap_bn": 5.65,
    "band": "nad 5 mld.",
-   "close": 127.75,
-   "entry_cap": 130.31,
-   "sl_hint": 121.18,
-   "tp_hint": 145.94,
-   "rs63_pct": 39.93,
-   "ret63_pct": 32.01,
-   "atr_pct": 3.36,
-   "vs_ma20_pct": 7.27,
-   "vs_ma50_pct": 21.66,
-   "ret20_pct": 11.07,
-   "rs20_pct": 18.62,
-   "trend_age": 28,
-   "earnings_date": "2027-02-25",
-   "bdays_to_earnings": 51,
+   "close": 58.94,
+   "entry_cap": 60.12,
+   "sl_hint": 55.91,
+   "tp_hint": 67.33,
+   "rs63_pct": 1.53,
+   "ret63_pct": -7.15,
+   "atr_pct": 3.66,
+   "vs_ma20_pct": 8.71,
+   "vs_ma50_pct": 12.27,
+   "ret20_pct": 18.59,
+   "rs20_pct": 25.53,
+   "trend_age": 13,
+   "earnings_date": "2027-02-18",
+   "bdays_to_earnings": 46,
    "earnings_source": "yahoo",
-   "revenue_growth_pct": 79.6,
+   "revenue_growth_pct": 36.2,
    "revenue_source": "výkaz",
    "F1_earnings_ok": true,
    "F2_revenue_ok": true
@@ -333,18 +248,18 @@
    "n1_veto": true,
    "market_cap_bn": 22.63,
    "band": "nad 5 mld.",
-   "close": 165.89,
-   "entry_cap": 169.21,
-   "sl_hint": 157.36,
-   "tp_hint": 189.51,
-   "rs63_pct": 2.36,
-   "ret63_pct": -5.56,
-   "atr_pct": 4.68,
-   "vs_ma20_pct": 5.26,
-   "vs_ma50_pct": 1.96,
-   "ret20_pct": 9.35,
-   "rs20_pct": 16.9,
-   "trend_age": 1,
+   "close": 167.2,
+   "entry_cap": 170.54,
+   "sl_hint": 158.61,
+   "tp_hint": 191.01,
+   "rs63_pct": 4.28,
+   "ret63_pct": -4.4,
+   "atr_pct": 4.54,
+   "vs_ma20_pct": 5.32,
+   "vs_ma50_pct": 3.02,
+   "ret20_pct": 16.09,
+   "rs20_pct": 23.03,
+   "trend_age": 2,
    "earnings_date": "2027-02-18",
    "bdays_to_earnings": 46,
    "earnings_source": "yahoo",
@@ -354,29 +269,85 @@
    "F2_revenue_ok": true
   },
   {
-   "ticker": "LNG",
-   "name": "Cheniere Energy Inc. Common Stock",
-   "sector": "Utilities",
-   "n1_etf": "XLU",
+   "ticker": "AXGN",
+   "name": "Axogen Inc. Common Stock",
+   "sector": "Health Care",
+   "n1_etf": "XLV",
    "n1_veto": true,
-   "market_cap_bn": 62.1,
-   "band": "nad 5 mld.",
-   "close": 314.0,
-   "entry_cap": 320.28,
-   "sl_hint": 297.86,
-   "tp_hint": 358.71,
-   "rs63_pct": 23.8,
-   "ret63_pct": 15.88,
-   "atr_pct": 2.62,
-   "vs_ma20_pct": 1.1,
-   "vs_ma50_pct": 4.89,
-   "ret20_pct": 1.7,
-   "rs20_pct": 9.25,
-   "trend_age": 25,
-   "earnings_date": "2027-02-25",
-   "bdays_to_earnings": 51,
+   "market_cap_bn": 3.82,
+   "band": "2-5 mld.",
+   "close": 63.95,
+   "entry_cap": 65.23,
+   "sl_hint": 60.66,
+   "tp_hint": 73.06,
+   "rs63_pct": 49.42,
+   "ret63_pct": 40.74,
+   "atr_pct": 3.44,
+   "vs_ma20_pct": 5.34,
+   "vs_ma50_pct": 26.88,
+   "ret20_pct": 15.47,
+   "rs20_pct": 22.41,
+   "trend_age": 34,
+   "earnings_date": "2027-02-23",
+   "bdays_to_earnings": 49,
    "earnings_source": "yahoo",
-   "revenue_growth_pct": 41.4,
+   "revenue_growth_pct": 26.2,
+   "revenue_source": "výkaz",
+   "F1_earnings_ok": true,
+   "F2_revenue_ok": true
+  },
+  {
+   "ticker": "CRCT",
+   "name": "Cricut Inc. Class A Common Stock",
+   "sector": "Technology",
+   "n1_etf": "QQQ",
+   "n1_veto": true,
+   "market_cap_bn": 2.04,
+   "band": "2-5 mld.",
+   "close": 9.79,
+   "entry_cap": 9.99,
+   "sl_hint": 9.29,
+   "tp_hint": 11.18,
+   "rs63_pct": 83.81,
+   "ret63_pct": 75.13,
+   "atr_pct": 4.7,
+   "vs_ma20_pct": 7.11,
+   "vs_ma50_pct": 23.92,
+   "ret20_pct": 13.18,
+   "rs20_pct": 20.12,
+   "trend_age": 29,
+   "earnings_date": "2027-03-02",
+   "bdays_to_earnings": 54,
+   "earnings_source": "yahoo",
+   "revenue_growth_pct": 10.7,
+   "revenue_source": "výkaz",
+   "F1_earnings_ok": true,
+   "F2_revenue_ok": true
+  },
+  {
+   "ticker": "VNO",
+   "name": "Vornado Realty Trust Common Stock",
+   "sector": "Real Estate",
+   "n1_etf": "XLRE",
+   "n1_veto": false,
+   "market_cap_bn": 6.95,
+   "band": "nad 5 mld.",
+   "close": 37.15,
+   "entry_cap": 37.89,
+   "sl_hint": 35.24,
+   "tp_hint": 42.44,
+   "rs63_pct": 15.37,
+   "ret63_pct": 6.69,
+   "atr_pct": 3.1,
+   "vs_ma20_pct": 5.87,
+   "vs_ma50_pct": 7.28,
+   "ret20_pct": 7.0,
+   "rs20_pct": 13.94,
+   "trend_age": 14,
+   "earnings_date": "2027-02-08",
+   "bdays_to_earnings": 38,
+   "earnings_source": "yahoo",
+   "revenue_growth_pct": 3.1,
    "revenue_source": "výkaz",
    "F1_earnings_ok": true,
    "F2_revenue_ok": true
@@ -384,95 +355,95 @@
  ],
  "legacy_top": [
   {
-   "ticker": "XERS",
-   "close": 19.18,
-   "ret63_pct": 156.07,
-   "rs63_pct": 163.99
-  },
-  {
-   "ticker": "BRZE",
-   "close": 46.66,
-   "ret63_pct": 83.56,
-   "rs63_pct": 91.48
-  },
-  {
-   "ticker": "BHC",
-   "close": 8.73,
-   "ret63_pct": 53.97,
-   "rs63_pct": 61.89
+   "ticker": "CRCT",
+   "close": 9.79,
+   "ret63_pct": 75.13,
+   "rs63_pct": 83.81
   },
   {
    "ticker": "AXGN",
-   "close": 62.82,
-   "ret63_pct": 39.69,
-   "rs63_pct": 47.61
+   "close": 63.95,
+   "ret63_pct": 40.74,
+   "rs63_pct": 49.42
   },
   {
-   "ticker": "RYTM",
-   "close": 127.75,
-   "ret63_pct": 32.01,
-   "rs63_pct": 39.93
+   "ticker": "RDY",
+   "close": 15.17,
+   "ret63_pct": 29.88,
+   "rs63_pct": 38.56
+  },
+  {
+   "ticker": "TSN",
+   "close": 63.42,
+   "ret63_pct": 21.68,
+   "rs63_pct": 30.36
+  },
+  {
+   "ticker": "CDW",
+   "close": 170.33,
+   "ret63_pct": 13.58,
+   "rs63_pct": 22.26
   }
  ],
  "near_misses": [
   {
+   "ticker": "VRDN",
+   "close": 40.08,
+   "rs20_pct": 41.44,
+   "fails": "V1"
+  },
+  {
    "ticker": "DNLI",
-   "close": 23.42,
-   "rs20_pct": 32.52,
+   "close": 23.92,
+   "rs20_pct": 39.24,
    "fails": "T3"
   },
   {
-   "ticker": "BMRN",
-   "close": 68.27,
-   "rs20_pct": 26.84,
+   "ticker": "VSTS",
+   "close": 16.48,
+   "rs20_pct": 27.32,
    "fails": "V1"
   },
   {
-   "ticker": "BIP",
-   "close": 46.99,
-   "rs20_pct": 26.54,
+   "ticker": "BAH",
+   "close": 103.9,
+   "rs20_pct": 27.03,
    "fails": "V1"
   },
   {
-   "ticker": "LIND",
-   "close": 40.35,
-   "rs20_pct": 24.34,
+   "ticker": "ANF",
+   "close": 174.67,
+   "rs20_pct": 26.77,
+   "fails": "V1"
+  },
+  {
+   "ticker": "ARQT",
+   "close": 32.23,
+   "rs20_pct": 25.65,
+   "fails": "V1"
+  },
+  {
+   "ticker": "RYTM",
+   "close": 127.58,
+   "rs20_pct": 25.64,
    "fails": "V1"
   },
   {
    "ticker": "BBIO",
-   "close": 90.62,
-   "rs20_pct": 23.29,
+   "close": 91.07,
+   "rs20_pct": 24.66,
    "fails": "V1"
   },
   {
-   "ticker": "XERS",
-   "close": 19.18,
-   "rs20_pct": 22.68,
-   "fails": "T6"
-  },
-  {
-   "ticker": "ARQT",
-   "close": 32.06,
-   "rs20_pct": 21.0,
-   "fails": "V1"
-  },
-  {
-   "ticker": "ALKS",
-   "close": 53.34,
-   "rs20_pct": 20.97,
-   "fails": "V1"
-  },
-  {
-   "ticker": "ALH",
-   "close": 26.61,
-   "rs20_pct": 20.16,
+   "ticker": "BIP",
+   "close": 46.52,
+   "rs20_pct": 24.53,
    "fails": "V1"
   },
   {
    "ticker": "TKO",
-   "close": 218.98,
-   "rs20_pct": 19.61,
+   "close": 220.9,
+   "rs20_pct": 23.01,
    "fails": "T3"
   }
  ]
