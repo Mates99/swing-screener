@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-18 06:35",
+ "generated_utc": "2026-12-18 08:49",
  "last_session": "2026-12-17",
  "universe_source": "cache",
  "funnel": {
   "universe": 1850,
-  "evaluated_fresh": 1808,
-  "stale": 1,
+  "evaluated_fresh": 1809,
+  "stale": 0,
   "missing": 41,
   "sito": 328,
   "passed_T_and_V": 25,
