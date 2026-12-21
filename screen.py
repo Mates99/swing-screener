@@ -220,6 +220,9 @@ def nasdaq_earnings_map(days=EARNINGS_SCAN_DAYS):
                     out[sym] = d
         except Exception as e:  # noqa: BLE001
             log(f"Nasdaq kalendár {d}: {type(e).__name__}: {e}")
+            if ok == 0 and total >= 5:
+                log("Nasdaq kalendár neodpovedá ani na 5 dní, ďalšie dni preskakujem (výsledky z Yahoo).")
+                break
         time.sleep(0.4)
     coverage = ok / total if total else 0
     log(f"Nasdaq kalendár výsledkov: {ok}/{total} dní načítaných, {len(out)} titulov")
@@ -342,8 +345,18 @@ def main():
         rows[-1]["n1_etf"] = etf
         rows[-1]["n1_veto"] = sem[etf]["veto"]
 
+    # Neprepisovať lepší výsledok horším: GitHub spúšťa behy s oneskorením a niekedy
+    # Yahoo vráti staršiu seansu. Novšia seansa v uloženom výsledku vždy vyhráva.
+    prev = {}
+    try:
+        prev = json.loads((OUT / "latest.json").read_text())
+    except Exception:  # noqa: BLE001
+        pass
+    if prev.get("last_session", "") > last_session:
+        log(f"Uložený výsledok má novšiu seansu {prev['last_session']} než tento beh ({last_session}), neukladám.")
+        sys.exit(0)
+
     allm = pd.DataFrame(rows).sort_values("rs20_pct", ascending=False)
-    allm.to_csv(OUT / "all.csv", index=False)
 
     passed = allm[allm["passed"]].head(FINALISTS_TO_CHECK)
     nasdaq_map, nasdaq_cov = nasdaq_earnings_map()
@@ -371,6 +384,12 @@ def main():
             "ret20_pct": r["ret20_pct"], "rs20_pct": r["rs20_pct"], "trend_age": int(r["trend_age"]),
             **extra, "F1_earnings_ok": f1, "F2_revenue_ok": f2,
         })
+
+    prev_cov = (prev.get("data_quality") or {}).get("nasdaq_earnings_coverage", 0) or 0
+    if prev.get("last_session") == last_session and prev_cov > nasdaq_cov:
+        log(f"Uložený výsledok tej istej seansy má lepšie pokrytie Nasdaq ({prev_cov} > {nasdaq_cov:.2f}), neukladám.")
+        sys.exit(0)
+    allm.to_csv(OUT / "all.csv", index=False)
 
     fail_counts = {}
     for f in allm.loc[allm["sito"], "fails"]:
