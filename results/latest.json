@@ -1,24 +1,25 @@
 {
- "generated_utc": "2026-12-24 03:14",
+ "generated_utc": "2026-12-24 07:26",
  "last_session": "2026-12-23",
  "universe_source": "cache",
  "funnel": {
   "universe": 1850,
-  "evaluated_fresh": 1161,
-  "stale": 647,
+  "evaluated_fresh": 1803,
+  "stale": 5,
   "missing": 42,
-  "sito": 235,
-  "passed_T_and_V": 21,
+  "sito": 363,
+  "passed_T_and_V": 28,
   "finalists_checked": 20
  },
  "first_fail_after_sito": {
-  "T1": 87,
-  "T7": 36,
-  "T6": 31,
-  "T2": 31,
-  "V1": 15,
-  "T3": 9,
-  "T5": 5
+  "T1": 105,
+  "T6": 58,
+  "T7": 56,
+  "T2": 41,
+  "V1": 37,
+  "T3": 22,
+  "T4": 9,
+  "T5": 7
  },
  "N1": {
   "SPY": {
@@ -84,16 +85,16 @@
     "ret20_pct": -1.71
    },
    "XLC": {
-    "close": 116.23,
-    "ma50": 107.6,
-    "vs_ma50_pct": 8.02,
+    "close": 116.62,
+    "ma50": 107.69,
+    "vs_ma50_pct": 8.3,
     "below_last2": [
      false,
      false
     ],
     "veto": false,
-    "ret63_pct": 3.26,
-    "ret20_pct": 12.19
+    "ret63_pct": 2.31,
+    "ret20_pct": 11.65
    },
    "XLE": {
     "close": 61.54,
@@ -144,16 +145,16 @@
     "ret20_pct": -3.82
    },
    "XLRE": {
-    "close": 44.24,
-    "ma50": 43.46,
-    "vs_ma50_pct": 1.8,
+    "close": 44.64,
+    "ma50": 43.51,
+    "vs_ma50_pct": 2.59,
     "below_last2": [
      false,
      false
     ],
     "veto": false,
-    "ret63_pct": 5.74,
-    "ret20_pct": 3.12
+    "ret63_pct": 7.18,
+    "ret20_pct": 2.72
    },
    "XLU": {
     "close": 43.35,
@@ -236,6 +237,90 @@
    "bdays_to_earnings": 28,
    "earnings_source": "yahoo",
    "revenue_growth_pct": 26.5,
+   "revenue_source": "výkaz",
+   "F1_earnings_ok": true,
+   "F2_revenue_ok": true
+  },
+  {
+   "ticker": "RAL",
+   "name": "Ralliant Corporation Common Stock",
+   "sector": "Industrials",
+   "n1_etf": "XLI",
+   "n1_veto": false,
+   "market_cap_bn": 8.06,
+   "band": "nad 5 mld.",
+   "close": 80.55,
+   "entry_cap": 82.16,
+   "sl_hint": 76.41,
+   "tp_hint": 92.02,
+   "rs63_pct": 19.39,
+   "ret63_pct": 15.12,
+   "atr_pct": 3.58,
+   "vs_ma20_pct": 9.98,
+   "vs_ma50_pct": 14.99,
+   "ret20_pct": 25.64,
+   "rs20_pct": 23.46,
+   "trend_age": 17,
+   "earnings_date": "2027-02-25",
+   "bdays_to_earnings": 45,
+   "earnings_source": "yahoo",
+   "revenue_growth_pct": 17.2,
+   "revenue_source": "výkaz",
+   "F1_earnings_ok": true,
+   "F2_revenue_ok": true
+  },
+  {
+   "ticker": "CRCT",
+   "name": "Cricut Inc. Class A Common Stock",
+   "sector": "Technology",
+   "n1_etf": "QQQ",
+   "n1_veto": false,
+   "market_cap_bn": 2.1,
+   "band": "2-5 mld.",
+   "close": 10.62,
+   "entry_cap": 10.83,
+   "sl_hint": 10.07,
+   "tp_hint": 12.13,
+   "rs63_pct": 83.66,
+   "ret63_pct": 79.39,
+   "atr_pct": 4.14,
+   "vs_ma20_pct": 9.48,
+   "vs_ma50_pct": 26.88,
+   "ret20_pct": 21.37,
+   "rs20_pct": 19.19,
+   "trend_age": 35,
+   "earnings_date": "2027-03-02",
+   "bdays_to_earnings": 48,
+   "earnings_source": "yahoo",
+   "revenue_growth_pct": 10.7,
+   "revenue_source": "výkaz",
+   "F1_earnings_ok": true,
+   "F2_revenue_ok": true
+  },
+  {
+   "ticker": "CMBT",
+   "name": "CMB.TECH NV Ordinary Shares",
+   "sector": "Consumer Discretionary",
+   "n1_etf": "XLY",
+   "n1_veto": false,
+   "market_cap_bn": 5.24,
+   "band": "nad 5 mld.",
+   "close": 20.51,
+   "entry_cap": 20.92,
+   "sl_hint": 19.46,
+   "tp_hint": 23.43,
+   "rs63_pct": 11.99,
+   "ret63_pct": 7.72,
+   "atr_pct": 3.36,
+   "vs_ma20_pct": 8.75,
+   "vs_ma50_pct": 13.82,
+   "ret20_pct": 16.93,
+   "rs20_pct": 14.75,
+   "trend_age": 5,
+   "earnings_date": "2027-02-25",
+   "bdays_to_earnings": 45,
+   "earnings_source": "yahoo",
+   "revenue_growth_pct": 76.8,
    "revenue_source": "výkaz",
    "F1_earnings_ok": true,
    "F2_revenue_ok": true
@@ -437,6 +522,62 @@
    "F2_revenue_ok": true
   },
   {
+   "ticker": "TVTX",
+   "name": "Travere Therapeutics Inc. Common Stock",
+   "sector": "Health Care",
+   "n1_etf": "XLV",
+   "n1_veto": true,
+   "market_cap_bn": 5.79,
+   "band": "nad 5 mld.",
+   "close": 59.42,
+   "entry_cap": 60.61,
+   "sl_hint": 56.37,
+   "tp_hint": 67.88,
+   "rs63_pct": 2.29,
+   "ret63_pct": -1.98,
+   "atr_pct": 3.4,
+   "vs_ma20_pct": 4.23,
+   "vs_ma50_pct": 11.57,
+   "ret20_pct": 11.61,
+   "rs20_pct": 9.43,
+   "trend_age": 19,
+   "earnings_date": "2027-02-18",
+   "bdays_to_earnings": 40,
+   "earnings_source": "yahoo",
+   "revenue_growth_pct": 36.2,
+   "revenue_source": "výkaz",
+   "F1_earnings_ok": true,
+   "F2_revenue_ok": true
+  },
+  {
+   "ticker": "SUNB",
+   "name": "Sunbelt Rentals Holdings Inc. Common Stock",
+   "sector": "Consumer Discretionary",
+   "n1_etf": "XLY",
+   "n1_veto": false,
+   "market_cap_bn": 31.78,
+   "band": "nad 5 mld.",
+   "close": 82.31,
+   "entry_cap": 83.96,
+   "sl_hint": 78.08,
+   "tp_hint": 94.03,
+   "rs63_pct": 17.43,
+   "ret63_pct": 13.16,
+   "atr_pct": 3.39,
+   "vs_ma20_pct": 2.43,
+   "vs_ma50_pct": 3.15,
+   "ret20_pct": 10.72,
+   "rs20_pct": 8.54,
+   "trend_age": 5,
+   "earnings_date": "2027-03-10",
+   "bdays_to_earnings": 54,
+   "earnings_source": "yahoo",
+   "revenue_growth_pct": 12.8,
+   "revenue_source": "výkaz",
+   "F1_earnings_ok": true,
+   "F2_revenue_ok": true
+  },
+  {
    "ticker": "BIP",
    "name": "Brookfield Infrastructure Partners Inc. Class A Subordinate Voting Shares",
    "sector": "Utilities",
@@ -631,186 +772,88 @@
    "revenue_source": "výkaz",
    "F1_earnings_ok": true,
    "F2_revenue_ok": false
-  },
-  {
-   "ticker": "EMR",
-   "name": "Emerson Electric Company Common Stock",
-   "sector": "Technology",
-   "n1_etf": "QQQ",
-   "n1_veto": false,
-   "market_cap_bn": 86.13,
-   "band": "nad 5 mld.",
-   "close": 164.4,
-   "entry_cap": 167.69,
-   "sl_hint": 155.95,
-   "tp_hint": 187.81,
-   "rs63_pct": 9.56,
-   "ret63_pct": 5.29,
-   "atr_pct": 2.6,
-   "vs_ma20_pct": 2.02,
-   "vs_ma50_pct": 1.29,
-   "ret20_pct": 4.73,
-   "rs20_pct": 2.55,
-   "trend_age": 1,
-   "earnings_date": "2027-02-02",
-   "bdays_to_earnings": 28,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 7.1,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "JCI",
-   "name": "Johnson Controls International plc Ordinary Share",
-   "sector": "Industrials",
-   "n1_etf": "XLI",
-   "n1_veto": false,
-   "market_cap_bn": 82.08,
-   "band": "nad 5 mld.",
-   "close": 142.66,
-   "entry_cap": 145.51,
-   "sl_hint": 135.33,
-   "tp_hint": 162.97,
-   "rs63_pct": 2.41,
-   "ret63_pct": -1.86,
-   "atr_pct": 2.74,
-   "vs_ma20_pct": 2.46,
-   "vs_ma50_pct": 0.49,
-   "ret20_pct": 4.1,
-   "rs20_pct": 1.92,
-   "trend_age": 1,
-   "earnings_date": "2027-02-03",
-   "bdays_to_earnings": 29,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 10.4,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "SIRI",
-   "name": "SiriusXM Holdings Inc. Common Stock",
-   "sector": "Consumer Discretionary",
-   "n1_etf": "XLY",
-   "n1_veto": false,
-   "market_cap_bn": 10.4,
-   "band": "nad 5 mld.",
-   "close": 33.15,
-   "entry_cap": 33.81,
-   "sl_hint": 31.45,
-   "tp_hint": 37.87,
-   "rs63_pct": 28.75,
-   "ret63_pct": 24.48,
-   "atr_pct": 2.53,
-   "vs_ma20_pct": 2.25,
-   "vs_ma50_pct": 7.11,
-   "ret20_pct": 3.11,
-   "rs20_pct": 0.93,
-   "trend_age": 39,
-   "earnings_date": "2027-02-04",
-   "bdays_to_earnings": 30,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": -0.3,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": false
-  },
-  {
-   "ticker": "FLS",
-   "name": "Flowserve Corporation Common Stock",
-   "sector": "Industrials",
-   "n1_etf": "XLI",
-   "n1_veto": false,
-   "market_cap_bn": 9.92,
-   "band": "nad 5 mld.",
-   "close": 84.51,
-   "entry_cap": 86.2,
-   "sl_hint": 80.17,
-   "tp_hint": 96.54,
-   "rs63_pct": 15.41,
-   "ret63_pct": 11.14,
-   "atr_pct": 3.03,
-   "vs_ma20_pct": 1.84,
-   "vs_ma50_pct": 6.22,
-   "ret20_pct": 2.35,
-   "rs20_pct": 0.17,
-   "trend_age": 5,
-   "earnings_date": "2027-02-04",
-   "bdays_to_earnings": 30,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 5.4,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "NBIX",
-   "name": "Neurocrine Biosciences Inc. Common Stock",
-   "sector": "Health Care",
-   "n1_etf": "XLV",
-   "n1_veto": true,
-   "market_cap_bn": 16.21,
-   "band": "nad 5 mld.",
-   "close": 165.39,
-   "entry_cap": 168.7,
-   "sl_hint": 156.89,
-   "tp_hint": 188.94,
-   "rs63_pct": 23.31,
-   "ret63_pct": 19.04,
-   "atr_pct": 3.42,
-   "vs_ma20_pct": -0.4,
-   "vs_ma50_pct": 4.17,
-   "ret20_pct": 1.17,
-   "rs20_pct": -1.01,
-   "trend_age": 36,
-   "earnings_date": "2027-02-11",
-   "bdays_to_earnings": 35,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 41.2,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
   }
  ],
  "legacy_top": [
+  {
+   "ticker": "SGRY",
+   "close": 27.84,
+   "ret63_pct": 96.06,
+   "rs63_pct": 100.33
+  },
+  {
+   "ticker": "GKOS",
+   "close": 279.45,
+   "ret63_pct": 80.43,
+   "rs63_pct": 84.7
+  },
+  {
+   "ticker": "CRCT",
+   "close": 10.62,
+   "ret63_pct": 79.39,
+   "rs63_pct": 83.66
+  },
+  {
+   "ticker": "ADT",
+   "close": 9.98,
+   "ret63_pct": 56.92,
+   "rs63_pct": 61.19
+  },
   {
    "ticker": "AXGN",
    "close": 67.05,
    "ret63_pct": 54.78,
    "rs63_pct": 59.05
-  },
-  {
-   "ticker": "BIP",
-   "close": 50.38,
-   "ret63_pct": 46.28,
-   "rs63_pct": 50.55
-  },
-  {
-   "ticker": "ANF",
-   "close": 188.43,
-   "ret63_pct": 40.31,
-   "rs63_pct": 44.58
-  },
-  {
-   "ticker": "SNY",
-   "close": 53.81,
-   "ret63_pct": 31.44,
-   "rs63_pct": 35.71
-  },
-  {
-   "ticker": "DIS",
-   "close": 134.94,
-   "ret63_pct": 27.83,
-   "rs63_pct": 32.1
   }
  ],
  "near_misses": [
+  {
+   "ticker": "P",
+   "close": 139.19,
+   "rs20_pct": 48.79,
+   "fails": "T3"
+  },
+  {
+   "ticker": "PANW",
+   "close": 496.6,
+   "rs20_pct": 38.5,
+   "fails": "T3"
+  },
+  {
+   "ticker": "ANET",
+   "close": 231.83,
+   "rs20_pct": 35.36,
+   "fails": "T3"
+  },
   {
    "ticker": "EXTR",
    "close": 33.2,
    "rs20_pct": 33.55,
    "fails": "T3"
+  },
+  {
+   "ticker": "GRND",
+   "close": 17.87,
+   "rs20_pct": 28.93,
+   "fails": "V1"
+  },
+  {
+   "ticker": "PLTR",
+   "close": 207.83,
+   "rs20_pct": 26.76,
+   "fails": "T3"
+  },
+  {
+   "ticker": "TLN",
+   "close": 437.54,
+   "rs20_pct": 23.67,
+   "fails": "T3"
+  },
+  {
+   "ticker": "ZS",
+   "close": 287.24,
+   "rs20_pct": 21.83,
+   "fails": "T4"
   },
   {
    "ticker": "LBTYK",
@@ -819,52 +862,10 @@
    "fails": "T3"
   },
   {
-   "ticker": "TKO",
-   "close": 223.87,
-   "rs20_pct": 15.99,
-   "fails": "V1"
-  },
-  {
-   "ticker": "HPQ",
-   "close": 32.02,
-   "rs20_pct": 12.42,
-   "fails": "V1"
-  },
-  {
-   "ticker": "NYT",
-   "close": 78.4,
-   "rs20_pct": 9.12,
-   "fails": "V1"
-  },
-  {
-   "ticker": "CXW",
-   "close": 32.68,
-   "rs20_pct": 8.26,
-   "fails": "T5"
-  },
-  {
-   "ticker": "GM",
-   "close": 90.61,
-   "rs20_pct": 7.89,
-   "fails": "V1"
-  },
-  {
-   "ticker": "OKE",
-   "close": 93.24,
-   "rs20_pct": 7.79,
-   "fails": "V1"
-  },
-  {
-   "ticker": "TRGP",
-   "close": 311.17,
-   "rs20_pct": 7.71,
-   "fails": "V1"
-  },
-  {
-   "ticker": "IRM",
-   "close": 115.06,
-   "rs20_pct": 6.33,
-   "fails": "T1"
+   "ticker": "CRWD",
+   "close": 257.07,
+   "rs20_pct": 19.74,
+   "fails": "T4"
   }
  ]
 }
