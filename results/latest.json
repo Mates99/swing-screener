@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-29 03:57",
+ "generated_utc": "2026-12-29 04:38",
  "last_session": "2026-12-28",
  "universe_source": "cache",
  "funnel": {
@@ -209,7 +209,7 @@
  },
  "data_quality": {
   "nasdaq_earnings_coverage": 0.0,
-  "finalists_earnings_unknown": 9,
+  "finalists_earnings_unknown": 0,
   "finalists_revenue_unknown": 0
  },
  "finalists": [
@@ -233,12 +233,12 @@
    "ret20_pct": 17.03,
    "rs20_pct": 15.62,
    "trend_age": 6,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-02-25",
+   "bdays_to_earnings": 42,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 45.8,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   },
   {
@@ -261,12 +261,12 @@
    "ret20_pct": 16.96,
    "rs20_pct": 15.55,
    "trend_age": 7,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-02-25",
+   "bdays_to_earnings": 42,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 76.8,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   },
   {
@@ -289,12 +289,12 @@
    "ret20_pct": 12.58,
    "rs20_pct": 11.17,
    "trend_age": 8,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-02-25",
+   "bdays_to_earnings": 42,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": -1.4,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": false
   },
   {
@@ -317,12 +317,12 @@
    "ret20_pct": 11.54,
    "rs20_pct": 10.13,
    "trend_age": 4,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-02-03",
+   "bdays_to_earnings": 26,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 209.7,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   },
   {
@@ -345,12 +345,12 @@
    "ret20_pct": 9.74,
    "rs20_pct": 8.33,
    "trend_age": 10,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-03-11",
+   "bdays_to_earnings": 52,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 11.8,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   },
   {
@@ -373,12 +373,12 @@
    "ret20_pct": 9.3,
    "rs20_pct": 7.89,
    "trend_age": 4,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-02-26",
+   "bdays_to_earnings": 43,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 112.9,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   },
   {
@@ -401,12 +401,12 @@
    "ret20_pct": 8.53,
    "rs20_pct": 7.12,
    "trend_age": 6,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-01-27",
+   "bdays_to_earnings": 21,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 32.0,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   },
   {
@@ -429,12 +429,12 @@
    "ret20_pct": 1.81,
    "rs20_pct": 0.4,
    "trend_age": 7,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-02-04",
+   "bdays_to_earnings": 27,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 5.4,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   },
   {
@@ -457,12 +457,12 @@
    "ret20_pct": 1.39,
    "rs20_pct": -0.02,
    "trend_age": 35,
-   "earnings_date": null,
-   "bdays_to_earnings": null,
-   "earnings_source": null,
+   "earnings_date": "2027-02-04",
+   "bdays_to_earnings": 27,
+   "earnings_source": "yahoo",
    "revenue_growth_pct": 2135.6,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": null,
+   "F1_earnings_ok": true,
    "F2_revenue_ok": true
   }
  ],
