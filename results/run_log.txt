@@ -1,11 +1,11 @@
-09:53:18 Nasdaq screener zlyhal: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
-09:53:18 univerzum: 1850 titulov (cache)
-09:55:34 Nasdaq kalendár 2026-12-31: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
-09:56:04 Nasdaq kalendár 2027-01-01: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
-09:56:35 Nasdaq kalendár 2027-01-04: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
-09:57:05 Nasdaq kalendár 2027-01-05: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
-09:57:36 Nasdaq kalendár 2027-01-06: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
-09:57:36 Nasdaq kalendár neodpovedá ani na 5 dní, ďalšie dni preskakujem (výsledky z Yahoo).
-09:57:36 Nasdaq kalendár výsledkov: 0/5 dní načítaných, 0 titulov
-09:58:21 {"universe": 1850, "evaluated_fresh": 1808, "stale": 0, "missing": 42, "sito": 352, "passed_T_and_V": 7, "finalists_checked": 7}
-09:58:21 {"nasdaq_earnings_coverage": 0.0, "finalists_earnings_unknown": 0, "finalists_revenue_unknown": 0}
+12:29:03 Nasdaq screener zlyhal: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=60)
+12:29:03 univerzum: 1850 titulov (cache)
+12:31:16 Nasdaq kalendár 2026-12-31: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
+12:31:47 Nasdaq kalendár 2027-01-01: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
+12:32:17 Nasdaq kalendár 2027-01-04: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
+12:32:48 Nasdaq kalendár 2027-01-05: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
+12:33:18 Nasdaq kalendár 2027-01-06: ReadTimeout: HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=30)
+12:33:18 Nasdaq kalendár neodpovedá ani na 5 dní, ďalšie dni preskakujem (výsledky z Yahoo).
+12:33:18 Nasdaq kalendár výsledkov: 0/5 dní načítaných, 0 titulov
+12:34:03 {"universe": 1850, "evaluated_fresh": 1807, "stale": 0, "missing": 43, "sito": 352, "passed_T_and_V": 7, "finalists_checked": 7}
+12:34:03 {"nasdaq_earnings_coverage": 0.0, "finalists_earnings_unknown": 0, "finalists_revenue_unknown": 0}
