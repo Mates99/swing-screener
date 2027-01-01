@@ -1,196 +1,195 @@
 {
- "generated_utc": "2027-01-01 02:04",
- "last_session": "2026-12-30",
+ "generated_utc": "2027-01-01 03:48",
+ "last_session": "2026-12-31",
  "universe_source": "cache",
  "funnel": {
   "universe": 1850,
-  "evaluated_fresh": 1797,
-  "stale": 11,
+  "evaluated_fresh": 1807,
+  "stale": 1,
   "missing": 42,
-  "sito": 352,
-  "passed_T_and_V": 7,
-  "finalists_checked": 7
+  "sito": 332,
+  "passed_T_and_V": 1,
+  "finalists_checked": 1
  },
  "first_fail_after_sito": {
-  "T1": 114,
-  "T6": 66,
-  "T7": 55,
-  "V1": 45,
-  "T2": 41,
-  "T3": 20,
-  "T5": 2,
+  "T1": 128,
+  "T6": 65,
+  "V1": 48,
+  "T7": 48,
+  "T2": 30,
+  "T3": 10,
   "T4": 2
  },
  "N1": {
   "SPY": {
-   "close": 729.61,
-   "ma50": 736.67,
-   "vs_ma50_pct": -0.96,
+   "close": 723.41,
+   "ma50": 735.76,
+   "vs_ma50_pct": -1.68,
    "below_last2": [
     true,
     true
    ],
    "veto": true,
-   "ret63_pct": -4.33,
-   "ret20_pct": -1.28
+   "ret63_pct": -5.31,
+   "ret20_pct": -2.09
   },
   "QQQ": {
-   "close": 669.63,
-   "ma50": 670.18,
-   "vs_ma50_pct": -0.08,
+   "close": 662.52,
+   "ma50": 669.08,
+   "vs_ma50_pct": -0.98,
    "below_last2": [
     true,
-    false
+    true
    ],
-   "veto": false,
-   "ret63_pct": -9.48,
-   "ret20_pct": -0.06
+   "veto": true,
+   "ret63_pct": -10.72,
+   "ret20_pct": -0.56
   },
   "veto": true,
   "sectors": {
    "SPY": {
-    "close": 729.61,
-    "ma50": 736.67,
-    "vs_ma50_pct": -0.96,
+    "close": 723.41,
+    "ma50": 735.76,
+    "vs_ma50_pct": -1.68,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": -4.33,
-    "ret20_pct": -1.28
+    "ret63_pct": -5.31,
+    "ret20_pct": -2.09
    },
    "QQQ": {
-    "close": 669.63,
-    "ma50": 670.18,
-    "vs_ma50_pct": -0.08,
+    "close": 662.52,
+    "ma50": 669.08,
+    "vs_ma50_pct": -0.98,
     "below_last2": [
      true,
-     false
+     true
     ],
-    "veto": false,
-    "ret63_pct": -9.48,
-    "ret20_pct": -0.06
+    "veto": true,
+    "ret63_pct": -10.72,
+    "ret20_pct": -0.56
    },
    "XLB": {
-    "close": 49.13,
-    "ma50": 51.0,
-    "vs_ma50_pct": -3.67,
+    "close": 48.92,
+    "ma50": 50.95,
+    "vs_ma50_pct": -3.99,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 0.88,
-    "ret20_pct": -4.97
+    "ret63_pct": 0.78,
+    "ret20_pct": -5.12
    },
    "XLC": {
-    "close": 114.5,
-    "ma50": 108.12,
-    "vs_ma50_pct": 5.9,
+    "close": 113.92,
+    "ma50": 108.2,
+    "vs_ma50_pct": 5.29,
     "below_last2": [
      false,
      false
     ],
     "veto": false,
-    "ret63_pct": 3.18,
-    "ret20_pct": 3.26
+    "ret63_pct": 3.62,
+    "ret20_pct": 3.03
    },
    "XLE": {
-    "close": 62.67,
-    "ma50": 63.13,
-    "vs_ma50_pct": -0.72,
+    "close": 62.74,
+    "ma50": 63.02,
+    "vs_ma50_pct": -0.45,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 1.9,
-    "ret20_pct": -0.67
+    "ret63_pct": 0.06,
+    "ret20_pct": -1.41
    },
    "XLF": {
-    "close": 55.43,
-    "ma50": 56.26,
-    "vs_ma50_pct": -1.48,
+    "close": 54.9,
+    "ma50": 56.25,
+    "vs_ma50_pct": -2.4,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 3.8,
-    "ret20_pct": -2.48
+    "ret63_pct": 2.69,
+    "ret20_pct": -4.04
    },
    "XLI": {
-    "close": 167.89,
-    "ma50": 166.47,
-    "vs_ma50_pct": 0.85,
+    "close": 165.39,
+    "ma50": 166.44,
+    "vs_ma50_pct": -0.63,
     "below_last2": [
-     false,
+     true,
      false
     ],
     "veto": false,
-    "ret63_pct": 0.54,
-    "ret20_pct": -1.25
+    "ret63_pct": -1.93,
+    "ret20_pct": -3.21
    },
    "XLP": {
-    "close": 88.1,
+    "close": 87.88,
     "ma50": 89.98,
-    "vs_ma50_pct": -2.09,
+    "vs_ma50_pct": -2.34,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 9.31,
-    "ret20_pct": -2.67
+    "ret63_pct": 9.4,
+    "ret20_pct": -4.13
    },
    "XLRE": {
-    "close": 44.29,
-    "ma50": 43.76,
-    "vs_ma50_pct": 1.22,
-    "below_last2": [
-     false,
-     false
-    ],
-    "veto": false,
-    "ret63_pct": 8.26,
-    "ret20_pct": 1.68
-   },
-   "XLU": {
-    "close": 43.0,
-    "ma50": 43.26,
-    "vs_ma50_pct": -0.61,
+    "close": 43.7,
+    "ma50": 43.78,
+    "vs_ma50_pct": -0.19,
     "below_last2": [
      true,
      false
     ],
     "veto": false,
-    "ret63_pct": 9.03,
-    "ret20_pct": -2.03
+    "ret63_pct": 7.42,
+    "ret20_pct": -0.21
    },
-   "XLV": {
-    "close": 180.7,
-    "ma50": 182.31,
-    "vs_ma50_pct": -0.88,
+   "XLU": {
+    "close": 42.62,
+    "ma50": 43.28,
+    "vs_ma50_pct": -1.52,
     "below_last2": [
      true,
      true
     ],
     "veto": true,
-    "ret63_pct": 7.29,
-    "ret20_pct": -0.05
+    "ret63_pct": 7.41,
+    "ret20_pct": -4.22
+   },
+   "XLV": {
+    "close": 179.66,
+    "ma50": 182.31,
+    "vs_ma50_pct": -1.45,
+    "below_last2": [
+     true,
+     true
+    ],
+    "veto": true,
+    "ret63_pct": 8.1,
+    "ret20_pct": -2.27
    },
    "XLY": {
-    "close": 117.68,
-    "ma50": 117.5,
-    "vs_ma50_pct": 0.15,
+    "close": 116.83,
+    "ma50": 117.52,
+    "vs_ma50_pct": -0.59,
     "below_last2": [
-     false,
+     true,
      false
     ],
     "veto": false,
-    "ret63_pct": 8.12,
-    "ret20_pct": -3.07
+    "ret63_pct": 7.37,
+    "ret20_pct": -3.73
    }
   },
   "sector_etf": {
@@ -214,197 +213,29 @@
  },
  "finalists": [
   {
-   "ticker": "ZS",
-   "name": "Zscaler Inc. Common Stock",
-   "sector": "Technology",
-   "n1_etf": "QQQ",
+   "ticker": "RELY",
+   "name": "Remitly Global Inc. Common Stock",
+   "sector": "Consumer Discretionary",
+   "n1_etf": "XLY",
    "n1_veto": false,
-   "market_cap_bn": 43.02,
+   "market_cap_bn": 5.34,
    "band": "nad 5 mld.",
-   "close": 304.39,
-   "entry_cap": 310.48,
-   "sl_hint": 288.74,
-   "tp_hint": 347.74,
-   "rs63_pct": 56.97,
-   "ret63_pct": 52.64,
+   "close": 26.98,
+   "entry_cap": 27.52,
+   "sl_hint": 25.59,
+   "tp_hint": 30.82,
+   "rs63_pct": 30.92,
+   "ret63_pct": 25.61,
    "atr_pct": 4.11,
-   "vs_ma20_pct": 9.05,
-   "vs_ma50_pct": 24.19,
-   "ret20_pct": 18.03,
-   "rs20_pct": 19.31,
-   "trend_age": 26,
-   "earnings_date": "2027-02-25",
-   "bdays_to_earnings": 39,
+   "vs_ma20_pct": 5.1,
+   "vs_ma50_pct": 11.76,
+   "ret20_pct": 15.6,
+   "rs20_pct": 17.69,
+   "trend_age": 22,
+   "earnings_date": "2027-02-17",
+   "bdays_to_earnings": 33,
    "earnings_source": "yahoo",
-   "revenue_growth_pct": 20.5,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "CRWD",
-   "name": "CrowdStrike Holdings Inc. Class A Common Stock",
-   "sector": "Technology",
-   "n1_etf": "QQQ",
-   "n1_veto": false,
-   "market_cap_bn": 242.25,
-   "band": "nad 5 mld.",
-   "close": 272.1,
-   "entry_cap": 277.54,
-   "sl_hint": 258.11,
-   "tp_hint": 310.85,
-   "rs63_pct": 7.11,
-   "ret63_pct": 2.78,
-   "atr_pct": 4.22,
-   "vs_ma20_pct": 8.74,
-   "vs_ma50_pct": 12.97,
-   "ret20_pct": 16.8,
-   "rs20_pct": 18.08,
-   "trend_age": 9,
-   "earnings_date": "2027-03-02",
-   "bdays_to_earnings": 42,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 28.3,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "GTLB",
-   "name": "GitLab Inc. Class A Common Stock",
-   "sector": "Technology",
-   "n1_etf": "QQQ",
-   "n1_veto": false,
-   "market_cap_bn": 8.19,
-   "band": "nad 5 mld.",
-   "close": 54.32,
-   "entry_cap": 55.41,
-   "sl_hint": 51.53,
-   "tp_hint": 62.06,
-   "rs63_pct": 19.29,
-   "ret63_pct": 14.96,
-   "atr_pct": 3.92,
-   "vs_ma20_pct": 4.06,
-   "vs_ma50_pct": 7.18,
-   "ret20_pct": 14.19,
-   "rs20_pct": 15.47,
-   "trend_age": 8,
-   "earnings_date": "2027-03-02",
-   "bdays_to_earnings": 42,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 20.2,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "FROG",
-   "name": "JFrog Ltd. Ordinary Shares",
-   "sector": "Technology",
-   "n1_etf": "QQQ",
-   "n1_veto": false,
-   "market_cap_bn": 13.9,
-   "band": "nad 5 mld.",
-   "close": 124.63,
-   "entry_cap": 127.12,
-   "sl_hint": 118.22,
-   "tp_hint": 142.38,
-   "rs63_pct": 32.76,
-   "ret63_pct": 28.43,
-   "atr_pct": 4.41,
-   "vs_ma20_pct": 8.35,
-   "vs_ma50_pct": 16.35,
-   "ret20_pct": 10.18,
-   "rs20_pct": 11.46,
-   "trend_age": 37,
-   "earnings_date": "2027-02-11",
-   "bdays_to_earnings": 29,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 30.9,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "IOT",
-   "name": "Samsara Inc. Class A Common Stock",
-   "sector": "Technology",
-   "n1_etf": "QQQ",
-   "n1_veto": false,
-   "market_cap_bn": 23.78,
-   "band": "nad 5 mld.",
-   "close": 44.55,
-   "entry_cap": 45.44,
-   "sl_hint": 42.26,
-   "tp_hint": 50.89,
-   "rs63_pct": 21.17,
-   "ret63_pct": 16.84,
-   "atr_pct": 3.57,
-   "vs_ma20_pct": 5.17,
-   "vs_ma50_pct": 6.73,
-   "ret20_pct": 10.03,
-   "rs20_pct": 11.31,
-   "trend_age": 9,
-   "earnings_date": "2027-03-04",
-   "bdays_to_earnings": 44,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 30.1,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "LFST",
-   "name": "LifeStance Health Group Inc. Common Stock",
-   "sector": "Health Care",
-   "n1_etf": "XLV",
-   "n1_veto": true,
-   "market_cap_bn": 5.62,
-   "band": "nad 5 mld.",
-   "close": 14.75,
-   "entry_cap": 15.04,
-   "sl_hint": 13.99,
-   "tp_hint": 16.85,
-   "rs63_pct": 26.94,
-   "ret63_pct": 22.61,
-   "atr_pct": 2.78,
-   "vs_ma20_pct": 1.17,
-   "vs_ma50_pct": 4.91,
-   "ret20_pct": 6.34,
-   "rs20_pct": 7.62,
-   "trend_age": 19,
-   "earnings_date": "2027-02-25",
-   "bdays_to_earnings": 39,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 25.3,
-   "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
-   "F2_revenue_ok": true
-  },
-  {
-   "ticker": "DOCU",
-   "name": "DocuSign Inc. Common Stock",
-   "sector": "Technology",
-   "n1_etf": "QQQ",
-   "n1_veto": false,
-   "market_cap_bn": 14.99,
-   "band": "nad 5 mld.",
-   "close": 82.49,
-   "entry_cap": 84.14,
-   "sl_hint": 78.25,
-   "tp_hint": 94.24,
-   "rs63_pct": 27.17,
-   "ret63_pct": 22.84,
-   "atr_pct": 2.96,
-   "vs_ma20_pct": 0.82,
-   "vs_ma50_pct": 2.27,
-   "ret20_pct": 5.99,
-   "rs20_pct": 7.27,
-   "trend_age": 2,
-   "earnings_date": "2027-03-16",
-   "bdays_to_earnings": 52,
-   "earnings_source": "yahoo",
-   "revenue_growth_pct": 9.6,
+   "revenue_growth_pct": 21.5,
    "revenue_source": "výkaz",
    "F1_earnings_ok": true,
    "F2_revenue_ok": true
@@ -412,95 +243,95 @@
  ],
  "legacy_top": [
   {
-   "ticker": "BAH",
-   "close": 111.23,
-   "ret63_pct": 60.23,
-   "rs63_pct": 64.56
+   "ticker": "BRZE",
+   "close": 46.74,
+   "ret63_pct": 82.22,
+   "rs63_pct": 87.53
   },
   {
-   "ticker": "GEN",
-   "close": 34.86,
-   "ret63_pct": 58.31,
-   "rs63_pct": 62.64
+   "ticker": "RXO",
+   "close": 30.04,
+   "ret63_pct": 40.64,
+   "rs63_pct": 45.95
   },
   {
-   "ticker": "ZS",
-   "close": 304.39,
-   "ret63_pct": 52.64,
-   "rs63_pct": 56.97
+   "ticker": "CBOE",
+   "close": 384.87,
+   "ret63_pct": 38.85,
+   "rs63_pct": 44.16
   },
   {
-   "ticker": "CDW",
-   "close": 189.61,
-   "ret63_pct": 47.95,
-   "rs63_pct": 52.28
+   "ticker": "RELY",
+   "close": 26.98,
+   "ret63_pct": 25.61,
+   "rs63_pct": 30.92
   },
   {
-   "ticker": "AMPL",
-   "close": 19.54,
-   "ret63_pct": 41.08,
-   "rs63_pct": 45.41
+   "ticker": "ZIM",
+   "close": 34.23,
+   "ret63_pct": 15.06,
+   "rs63_pct": 20.37
   }
  ],
  "near_misses": [
   {
-   "ticker": "S",
-   "close": 39.41,
-   "rs20_pct": 53.03,
-   "fails": "T3"
-  },
-  {
-   "ticker": "FTNT",
-   "close": 214.82,
-   "rs20_pct": 48.92,
-   "fails": "T3"
-  },
-  {
-   "ticker": "ATEN",
-   "close": 49.16,
-   "rs20_pct": 45.61,
-   "fails": "T3"
-  },
-  {
    "ticker": "FFIV",
-   "close": 465.82,
-   "rs20_pct": 41.04,
-   "fails": "T3"
+   "close": 466.28,
+   "rs20_pct": 42.65,
+   "fails": "V1"
   },
   {
    "ticker": "CSCO",
-   "close": 137.38,
-   "rs20_pct": 36.39,
-   "fails": "T3"
+   "close": 134.31,
+   "rs20_pct": 34.49,
+   "fails": "V1"
   },
   {
    "ticker": "PANW",
-   "close": 522.92,
-   "rs20_pct": 32.81,
-   "fails": "T3"
+   "close": 514.17,
+   "rs20_pct": 29.18,
+   "fails": "V1"
   },
   {
-   "ticker": "EXTR",
-   "close": 35.48,
-   "rs20_pct": 29.83,
-   "fails": "T3"
+   "ticker": "RLAY",
+   "close": 24.72,
+   "rs20_pct": 28.47,
+   "fails": "V1"
   },
   {
-   "ticker": "BAH",
-   "close": 111.23,
-   "rs20_pct": 29.04,
-   "fails": "T6"
-  },
-  {
-   "ticker": "SAIL",
-   "close": 29.48,
-   "rs20_pct": 27.16,
-   "fails": "T3"
+   "ticker": "P",
+   "close": 136.02,
+   "rs20_pct": 23.95,
+   "fails": "V1"
   },
   {
    "ticker": "SHOP",
-   "close": 176.06,
-   "rs20_pct": 26.25,
+   "close": 172.11,
+   "rs20_pct": 22.82,
+   "fails": "V1"
+  },
+  {
+   "ticker": "GRND",
+   "close": 17.38,
+   "rs20_pct": 19.92,
+   "fails": "V1"
+  },
+  {
+   "ticker": "ANET",
+   "close": 228.02,
+   "rs20_pct": 16.74,
+   "fails": "V1"
+  },
+  {
+   "ticker": "PLTR",
+   "close": 210.54,
+   "rs20_pct": 16.61,
+   "fails": "V1"
+  },
+  {
+   "ticker": "KMX",
+   "close": 57.44,
+   "rs20_pct": 16.26,
    "fails": "V1"
   }
  ]
