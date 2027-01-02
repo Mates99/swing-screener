@@ -1,19 +1,19 @@
 {
- "generated_utc": "2027-01-02 09:36",
+ "generated_utc": "2027-01-02 11:36",
  "last_session": "2026-12-31",
  "universe_source": "cache",
  "funnel": {
   "universe": 1850,
-  "evaluated_fresh": 1808,
+  "evaluated_fresh": 1807,
   "stale": 0,
-  "missing": 42,
-  "sito": 332,
+  "missing": 43,
+  "sito": 331,
   "passed_T_and_V": 1,
   "finalists_checked": 1
  },
  "first_fail_after_sito": {
   "T1": 128,
-  "T6": 65,
+  "T6": 64,
   "V1": 48,
   "T7": 48,
   "T2": 30,
