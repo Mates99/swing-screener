@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01 12:55",
+ "generated_utc": "2027-01-02 02:10",
  "last_session": "2026-12-31",
  "universe_source": "cache",
  "funnel": {
@@ -208,7 +208,7 @@
  },
  "data_quality": {
   "nasdaq_earnings_coverage": 0.0,
-  "finalists_earnings_unknown": 0,
+  "finalists_earnings_unknown": 1,
   "finalists_revenue_unknown": 0
  },
  "finalists": [
@@ -232,12 +232,12 @@
    "ret20_pct": 15.6,
    "rs20_pct": 17.69,
    "trend_age": 22,
-   "earnings_date": "2027-02-17",
-   "bdays_to_earnings": 33,
-   "earnings_source": "yahoo",
+   "earnings_date": null,
+   "bdays_to_earnings": null,
+   "earnings_source": null,
    "revenue_growth_pct": 21.5,
    "revenue_source": "výkaz",
-   "F1_earnings_ok": true,
+   "F1_earnings_ok": null,
    "F2_revenue_ok": true
   }
  ],
